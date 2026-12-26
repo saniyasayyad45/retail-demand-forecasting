@@ -364,26 +364,33 @@ The project translates historical retail data into measurable planning outputs.
 retail-demand-forecasting/
 │
 ├── data/
-│   ├── raw/
 │   └── processed/
 │
 ├── outputs/
 │   ├── inventory/
-│   └── forecasting/
+│   └── [forecasting results and visualisations]
 │
 ├── src/
-│   ├── exploratory_analysis/
-│   ├── forecasting/
-│   └── inventory/
+│   ├── 01_exploratory_data_analysis.py
+│   ├── 02_prepare_forecasting_data.py
+│   ├── 03_demand_pattern_analysis.py
+│   ├── ...
+│   ├── 16_store_level_forecasting.py
+│   ├── 17_rolling_forecast_evaluation.py
+│   ├── 18_forecast_error_analysis.py
+│   │
+│   ├── inventory/
+│   │   ├── 19_build_inventory_dataset.py
+│   │   └── 20_replenishment_model.py
+│   │
+│   └── load_forecasting_data.py
 │
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
 
-The repository contains the Python scripts, processed analytical outputs, forecasting results, and inventory scenario files used in the project.
-
----
+The repository contains Python scripts for exploratory analysis, demand forecasting, model evaluation, and inventory scenario modelling, along with their analytical outputs.
 
 ## ⚠️ 10. Limitations & Assumptions
 
