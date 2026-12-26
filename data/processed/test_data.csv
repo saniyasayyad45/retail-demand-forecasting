@@ -1,0 +1,1720 @@
+forecast_date,product_division,product_category,gross_demand,returned_quantity,net_quantity,products_sold,stores_with_sales,no_recorded_sales,dataset
+2026-02-19,Femme Footwear,Femme Footwear Boot Collection,7.0,3.0,4.0,10,7,False,test
+2026-02-20,Femme Footwear,Femme Footwear Boot Collection,8.0,2.0,6.0,8,6,False,test
+2026-02-21,Femme Footwear,Femme Footwear Boot Collection,11.0,3.0,8.0,10,9,False,test
+2026-02-22,Femme Footwear,Femme Footwear Boot Collection,11.0,0.0,11.0,11,9,False,test
+2026-02-23,Femme Footwear,Femme Footwear Boot Collection,0.0,1.0,-1.0,1,1,False,test
+2026-02-24,Femme Footwear,Femme Footwear Boot Collection,7.0,0.0,7.0,7,5,False,test
+2026-02-25,Femme Footwear,Femme Footwear Boot Collection,15.0,2.0,13.0,12,9,False,test
+2026-02-26,Femme Footwear,Femme Footwear Boot Collection,11.0,0.0,11.0,10,8,False,test
+2026-02-27,Femme Footwear,Femme Footwear Boot Collection,12.0,1.0,11.0,9,10,False,test
+2026-02-28,Femme Footwear,Femme Footwear Boot Collection,13.0,0.0,13.0,11,10,False,test
+2026-03-01,Femme Footwear,Femme Footwear Boot Collection,6.0,1.0,5.0,4,6,False,test
+2026-03-02,Femme Footwear,Femme Footwear Boot Collection,6.0,1.0,5.0,6,5,False,test
+2026-03-03,Femme Footwear,Femme Footwear Boot Collection,8.0,0.0,8.0,7,7,False,test
+2026-03-04,Femme Footwear,Femme Footwear Boot Collection,5.0,0.0,5.0,5,5,False,test
+2026-03-05,Femme Footwear,Femme Footwear Boot Collection,3.0,1.0,2.0,4,3,False,test
+2026-03-06,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-07,Femme Footwear,Femme Footwear Boot Collection,9.0,0.0,9.0,9,7,False,test
+2026-03-08,Femme Footwear,Femme Footwear Boot Collection,5.0,1.0,4.0,5,6,False,test
+2026-03-09,Femme Footwear,Femme Footwear Boot Collection,2.0,1.0,1.0,3,3,False,test
+2026-03-10,Femme Footwear,Femme Footwear Boot Collection,5.0,0.0,5.0,4,4,False,test
+2026-03-11,Femme Footwear,Femme Footwear Boot Collection,2.0,1.0,1.0,3,2,False,test
+2026-03-12,Femme Footwear,Femme Footwear Boot Collection,5.0,0.0,5.0,5,4,False,test
+2026-03-13,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-03-14,Femme Footwear,Femme Footwear Boot Collection,5.0,0.0,5.0,3,4,False,test
+2026-03-15,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-16,Femme Footwear,Femme Footwear Boot Collection,4.0,3.0,1.0,6,4,False,test
+2026-03-17,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-03-18,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-19,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-20,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-03-21,Femme Footwear,Femme Footwear Boot Collection,3.0,2.0,1.0,4,3,False,test
+2026-03-22,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-23,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-03-24,Femme Footwear,Femme Footwear Boot Collection,4.0,1.0,3.0,5,3,False,test
+2026-03-25,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-03-26,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-27,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-28,Femme Footwear,Femme Footwear Boot Collection,4.0,1.0,3.0,3,5,False,test
+2026-03-29,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-03-30,Femme Footwear,Femme Footwear Boot Collection,0.0,0.0,0.0,0,0,True,test
+2026-03-31,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-01,Femme Footwear,Femme Footwear Boot Collection,3.0,0.0,3.0,3,3,False,test
+2026-04-02,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-03,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-04,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-05,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-06,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,1,False,test
+2026-04-07,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-08,Femme Footwear,Femme Footwear Boot Collection,0.0,0.0,0.0,0,0,True,test
+2026-04-09,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-10,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-11,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-12,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-13,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-14,Femme Footwear,Femme Footwear Boot Collection,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-16,Femme Footwear,Femme Footwear Boot Collection,1.0,1.0,0.0,2,1,False,test
+2026-04-17,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-18,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-19,Femme Footwear,Femme Footwear Boot Collection,0.0,0.0,0.0,0,0,True,test
+2026-04-20,Femme Footwear,Femme Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-21,Femme Footwear,Femme Footwear Boot Collection,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-23,Femme Footwear,Femme Footwear Boot Collection,2.0,1.0,1.0,3,2,False,test
+2026-04-24,Femme Footwear,Femme Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-02-19,Femme Footwear,Femme Footwear Court Casual,12.0,1.0,11.0,13,10,False,test
+2026-02-20,Femme Footwear,Femme Footwear Court Casual,22.0,2.0,20.0,20,15,False,test
+2026-02-21,Femme Footwear,Femme Footwear Court Casual,28.0,2.0,26.0,26,19,False,test
+2026-02-22,Femme Footwear,Femme Footwear Court Casual,22.0,2.0,20.0,19,18,False,test
+2026-02-23,Femme Footwear,Femme Footwear Court Casual,9.0,1.0,8.0,9,5,False,test
+2026-02-24,Femme Footwear,Femme Footwear Court Casual,12.0,2.0,10.0,13,12,False,test
+2026-02-25,Femme Footwear,Femme Footwear Court Casual,28.0,1.0,27.0,26,20,False,test
+2026-02-26,Femme Footwear,Femme Footwear Court Casual,29.0,1.0,28.0,23,18,False,test
+2026-02-27,Femme Footwear,Femme Footwear Court Casual,40.0,2.0,38.0,30,21,False,test
+2026-02-28,Femme Footwear,Femme Footwear Court Casual,36.0,2.0,34.0,29,21,False,test
+2026-03-01,Femme Footwear,Femme Footwear Court Casual,20.0,2.0,18.0,17,17,False,test
+2026-03-02,Femme Footwear,Femme Footwear Court Casual,16.0,2.0,14.0,16,11,False,test
+2026-03-03,Femme Footwear,Femme Footwear Court Casual,12.0,1.0,11.0,11,11,False,test
+2026-03-04,Femme Footwear,Femme Footwear Court Casual,16.0,2.0,14.0,14,13,False,test
+2026-03-05,Femme Footwear,Femme Footwear Court Casual,27.0,2.0,25.0,21,14,False,test
+2026-03-06,Femme Footwear,Femme Footwear Court Casual,34.0,2.0,32.0,31,23,False,test
+2026-03-07,Femme Footwear,Femme Footwear Court Casual,40.0,5.0,35.0,34,28,False,test
+2026-03-08,Femme Footwear,Femme Footwear Court Casual,19.0,3.0,16.0,18,15,False,test
+2026-03-09,Femme Footwear,Femme Footwear Court Casual,10.0,2.0,8.0,11,10,False,test
+2026-03-10,Femme Footwear,Femme Footwear Court Casual,15.0,0.0,15.0,14,13,False,test
+2026-03-11,Femme Footwear,Femme Footwear Court Casual,11.0,1.0,10.0,12,11,False,test
+2026-03-12,Femme Footwear,Femme Footwear Court Casual,24.0,3.0,21.0,22,14,False,test
+2026-03-13,Femme Footwear,Femme Footwear Court Casual,31.0,3.0,28.0,22,20,False,test
+2026-03-14,Femme Footwear,Femme Footwear Court Casual,48.0,1.0,47.0,41,25,False,test
+2026-03-15,Femme Footwear,Femme Footwear Court Casual,22.0,2.0,20.0,20,15,False,test
+2026-03-16,Femme Footwear,Femme Footwear Court Casual,9.0,1.0,8.0,9,8,False,test
+2026-03-17,Femme Footwear,Femme Footwear Court Casual,15.0,2.0,13.0,16,12,False,test
+2026-03-18,Femme Footwear,Femme Footwear Court Casual,25.0,1.0,24.0,20,19,False,test
+2026-03-19,Femme Footwear,Femme Footwear Court Casual,18.0,1.0,17.0,18,14,False,test
+2026-03-20,Femme Footwear,Femme Footwear Court Casual,22.0,1.0,21.0,21,17,False,test
+2026-03-21,Femme Footwear,Femme Footwear Court Casual,45.0,2.0,43.0,36,28,False,test
+2026-03-22,Femme Footwear,Femme Footwear Court Casual,8.0,3.0,5.0,11,9,False,test
+2026-03-23,Femme Footwear,Femme Footwear Court Casual,11.0,0.0,11.0,11,11,False,test
+2026-03-24,Femme Footwear,Femme Footwear Court Casual,10.0,1.0,9.0,9,10,False,test
+2026-03-25,Femme Footwear,Femme Footwear Court Casual,12.0,0.0,12.0,9,9,False,test
+2026-03-26,Femme Footwear,Femme Footwear Court Casual,11.0,0.0,11.0,10,10,False,test
+2026-03-27,Femme Footwear,Femme Footwear Court Casual,36.0,0.0,36.0,32,21,False,test
+2026-03-28,Femme Footwear,Femme Footwear Court Casual,43.0,1.0,42.0,37,25,False,test
+2026-03-29,Femme Footwear,Femme Footwear Court Casual,18.0,0.0,18.0,17,11,False,test
+2026-03-30,Femme Footwear,Femme Footwear Court Casual,14.0,0.0,14.0,14,13,False,test
+2026-03-31,Femme Footwear,Femme Footwear Court Casual,16.0,2.0,14.0,17,14,False,test
+2026-04-01,Femme Footwear,Femme Footwear Court Casual,19.0,0.0,19.0,17,13,False,test
+2026-04-02,Femme Footwear,Femme Footwear Court Casual,10.0,2.0,8.0,11,8,False,test
+2026-04-03,Femme Footwear,Femme Footwear Court Casual,32.0,0.0,32.0,29,23,False,test
+2026-04-04,Femme Footwear,Femme Footwear Court Casual,40.0,3.0,37.0,31,23,False,test
+2026-04-05,Femme Footwear,Femme Footwear Court Casual,11.0,0.0,11.0,10,9,False,test
+2026-04-06,Femme Footwear,Femme Footwear Court Casual,7.0,1.0,6.0,8,5,False,test
+2026-04-07,Femme Footwear,Femme Footwear Court Casual,11.0,1.0,10.0,10,10,False,test
+2026-04-08,Femme Footwear,Femme Footwear Court Casual,13.0,3.0,10.0,14,11,False,test
+2026-04-09,Femme Footwear,Femme Footwear Court Casual,21.0,0.0,21.0,19,14,False,test
+2026-04-10,Femme Footwear,Femme Footwear Court Casual,24.0,2.0,22.0,22,17,False,test
+2026-04-11,Femme Footwear,Femme Footwear Court Casual,29.0,2.0,27.0,27,19,False,test
+2026-04-12,Femme Footwear,Femme Footwear Court Casual,14.0,0.0,14.0,14,11,False,test
+2026-04-13,Femme Footwear,Femme Footwear Court Casual,14.0,1.0,13.0,15,12,False,test
+2026-04-14,Femme Footwear,Femme Footwear Court Casual,18.0,3.0,15.0,16,12,False,test
+2026-04-15,Femme Footwear,Femme Footwear Court Casual,12.0,0.0,12.0,10,10,False,test
+2026-04-16,Femme Footwear,Femme Footwear Court Casual,25.0,0.0,25.0,19,17,False,test
+2026-04-17,Femme Footwear,Femme Footwear Court Casual,33.0,1.0,32.0,22,18,False,test
+2026-04-18,Femme Footwear,Femme Footwear Court Casual,34.0,4.0,30.0,32,23,False,test
+2026-04-19,Femme Footwear,Femme Footwear Court Casual,12.0,1.0,11.0,12,11,False,test
+2026-04-20,Femme Footwear,Femme Footwear Court Casual,10.0,1.0,9.0,9,8,False,test
+2026-04-21,Femme Footwear,Femme Footwear Court Casual,9.0,1.0,8.0,10,9,False,test
+2026-04-22,Femme Footwear,Femme Footwear Court Casual,6.0,0.0,6.0,5,6,False,test
+2026-04-23,Femme Footwear,Femme Footwear Court Casual,21.0,0.0,21.0,20,17,False,test
+2026-04-24,Femme Footwear,Femme Footwear Court Casual,27.0,1.0,26.0,23,19,False,test
+2026-02-19,Femme Footwear,Femme Footwear Flight Classic,5.0,2.0,3.0,6,5,False,test
+2026-02-20,Femme Footwear,Femme Footwear Flight Classic,17.0,1.0,16.0,16,12,False,test
+2026-02-21,Femme Footwear,Femme Footwear Flight Classic,18.0,2.0,16.0,13,14,False,test
+2026-02-22,Femme Footwear,Femme Footwear Flight Classic,4.0,0.0,4.0,4,4,False,test
+2026-02-23,Femme Footwear,Femme Footwear Flight Classic,6.0,0.0,6.0,6,5,False,test
+2026-02-24,Femme Footwear,Femme Footwear Flight Classic,8.0,0.0,8.0,7,5,False,test
+2026-02-25,Femme Footwear,Femme Footwear Flight Classic,12.0,0.0,12.0,10,8,False,test
+2026-02-26,Femme Footwear,Femme Footwear Flight Classic,12.0,1.0,11.0,9,8,False,test
+2026-02-27,Femme Footwear,Femme Footwear Flight Classic,28.0,1.0,27.0,16,21,False,test
+2026-02-28,Femme Footwear,Femme Footwear Flight Classic,14.0,0.0,14.0,8,12,False,test
+2026-03-01,Femme Footwear,Femme Footwear Flight Classic,12.0,0.0,12.0,8,9,False,test
+2026-03-02,Femme Footwear,Femme Footwear Flight Classic,2.0,0.0,2.0,2,2,False,test
+2026-03-03,Femme Footwear,Femme Footwear Flight Classic,10.0,0.0,10.0,8,7,False,test
+2026-03-04,Femme Footwear,Femme Footwear Flight Classic,11.0,1.0,10.0,11,10,False,test
+2026-03-05,Femme Footwear,Femme Footwear Flight Classic,13.0,0.0,13.0,12,11,False,test
+2026-03-06,Femme Footwear,Femme Footwear Flight Classic,14.0,1.0,13.0,12,10,False,test
+2026-03-07,Femme Footwear,Femme Footwear Flight Classic,24.0,2.0,22.0,20,16,False,test
+2026-03-08,Femme Footwear,Femme Footwear Flight Classic,6.0,1.0,5.0,6,6,False,test
+2026-03-09,Femme Footwear,Femme Footwear Flight Classic,5.0,0.0,5.0,5,4,False,test
+2026-03-10,Femme Footwear,Femme Footwear Flight Classic,5.0,0.0,5.0,5,4,False,test
+2026-03-11,Femme Footwear,Femme Footwear Flight Classic,11.0,0.0,11.0,8,8,False,test
+2026-03-12,Femme Footwear,Femme Footwear Flight Classic,8.0,0.0,8.0,8,6,False,test
+2026-03-13,Femme Footwear,Femme Footwear Flight Classic,18.0,0.0,18.0,12,11,False,test
+2026-03-14,Femme Footwear,Femme Footwear Flight Classic,22.0,0.0,22.0,13,18,False,test
+2026-03-15,Femme Footwear,Femme Footwear Flight Classic,10.0,1.0,9.0,6,10,False,test
+2026-03-16,Femme Footwear,Femme Footwear Flight Classic,3.0,1.0,2.0,4,4,False,test
+2026-03-17,Femme Footwear,Femme Footwear Flight Classic,5.0,1.0,4.0,4,5,False,test
+2026-03-18,Femme Footwear,Femme Footwear Flight Classic,4.0,1.0,3.0,4,5,False,test
+2026-03-19,Femme Footwear,Femme Footwear Flight Classic,4.0,1.0,3.0,4,3,False,test
+2026-03-20,Femme Footwear,Femme Footwear Flight Classic,14.0,0.0,14.0,11,12,False,test
+2026-03-21,Femme Footwear,Femme Footwear Flight Classic,24.0,1.0,23.0,14,17,False,test
+2026-03-22,Femme Footwear,Femme Footwear Flight Classic,9.0,0.0,9.0,6,9,False,test
+2026-03-23,Femme Footwear,Femme Footwear Flight Classic,4.0,0.0,4.0,4,4,False,test
+2026-03-24,Femme Footwear,Femme Footwear Flight Classic,7.0,0.0,7.0,7,7,False,test
+2026-03-25,Femme Footwear,Femme Footwear Flight Classic,5.0,0.0,5.0,4,5,False,test
+2026-03-26,Femme Footwear,Femme Footwear Flight Classic,6.0,1.0,5.0,6,4,False,test
+2026-03-27,Femme Footwear,Femme Footwear Flight Classic,9.0,0.0,9.0,6,6,False,test
+2026-03-28,Femme Footwear,Femme Footwear Flight Classic,15.0,0.0,15.0,11,13,False,test
+2026-03-29,Femme Footwear,Femme Footwear Flight Classic,5.0,1.0,4.0,5,6,False,test
+2026-03-30,Femme Footwear,Femme Footwear Flight Classic,7.0,1.0,6.0,5,7,False,test
+2026-03-31,Femme Footwear,Femme Footwear Flight Classic,5.0,0.0,5.0,5,5,False,test
+2026-04-01,Femme Footwear,Femme Footwear Flight Classic,10.0,1.0,9.0,8,9,False,test
+2026-04-02,Femme Footwear,Femme Footwear Flight Classic,12.0,0.0,12.0,9,11,False,test
+2026-04-03,Femme Footwear,Femme Footwear Flight Classic,23.0,0.0,23.0,13,17,False,test
+2026-04-04,Femme Footwear,Femme Footwear Flight Classic,30.0,1.0,29.0,12,19,False,test
+2026-04-05,Femme Footwear,Femme Footwear Flight Classic,7.0,0.0,7.0,7,6,False,test
+2026-04-06,Femme Footwear,Femme Footwear Flight Classic,5.0,1.0,4.0,5,6,False,test
+2026-04-07,Femme Footwear,Femme Footwear Flight Classic,10.0,1.0,9.0,6,9,False,test
+2026-04-08,Femme Footwear,Femme Footwear Flight Classic,3.0,1.0,2.0,4,4,False,test
+2026-04-09,Femme Footwear,Femme Footwear Flight Classic,9.0,0.0,9.0,7,6,False,test
+2026-04-10,Femme Footwear,Femme Footwear Flight Classic,10.0,1.0,9.0,9,9,False,test
+2026-04-11,Femme Footwear,Femme Footwear Flight Classic,20.0,0.0,20.0,12,16,False,test
+2026-04-12,Femme Footwear,Femme Footwear Flight Classic,11.0,0.0,11.0,9,9,False,test
+2026-04-13,Femme Footwear,Femme Footwear Flight Classic,8.0,1.0,7.0,8,7,False,test
+2026-04-14,Femme Footwear,Femme Footwear Flight Classic,8.0,1.0,7.0,7,8,False,test
+2026-04-15,Femme Footwear,Femme Footwear Flight Classic,3.0,2.0,1.0,5,5,False,test
+2026-04-16,Femme Footwear,Femme Footwear Flight Classic,7.0,1.0,6.0,6,6,False,test
+2026-04-17,Femme Footwear,Femme Footwear Flight Classic,5.0,1.0,4.0,5,5,False,test
+2026-04-18,Femme Footwear,Femme Footwear Flight Classic,22.0,1.0,21.0,12,14,False,test
+2026-04-19,Femme Footwear,Femme Footwear Flight Classic,5.0,0.0,5.0,5,5,False,test
+2026-04-20,Femme Footwear,Femme Footwear Flight Classic,4.0,0.0,4.0,3,4,False,test
+2026-04-21,Femme Footwear,Femme Footwear Flight Classic,8.0,0.0,8.0,8,6,False,test
+2026-04-22,Femme Footwear,Femme Footwear Flight Classic,1.0,0.0,1.0,1,1,False,test
+2026-04-23,Femme Footwear,Femme Footwear Flight Classic,10.0,0.0,10.0,7,9,False,test
+2026-04-24,Femme Footwear,Femme Footwear Flight Classic,11.0,0.0,11.0,8,10,False,test
+2026-02-19,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-02-20,Femme Footwear,Femme Footwear Modern Legend,7.0,2.0,5.0,8,4,False,test
+2026-02-21,Femme Footwear,Femme Footwear Modern Legend,6.0,0.0,6.0,4,5,False,test
+2026-02-22,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,3,3,False,test
+2026-02-23,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-02-24,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,3,3,False,test
+2026-02-25,Femme Footwear,Femme Footwear Modern Legend,4.0,0.0,4.0,4,4,False,test
+2026-02-26,Femme Footwear,Femme Footwear Modern Legend,4.0,0.0,4.0,3,3,False,test
+2026-02-27,Femme Footwear,Femme Footwear Modern Legend,9.0,0.0,9.0,7,8,False,test
+2026-02-28,Femme Footwear,Femme Footwear Modern Legend,3.0,1.0,2.0,4,2,False,test
+2026-03-01,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-02,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,2,3,False,test
+2026-03-03,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-04,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-05,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-06,Femme Footwear,Femme Footwear Modern Legend,4.0,0.0,4.0,3,4,False,test
+2026-03-07,Femme Footwear,Femme Footwear Modern Legend,7.0,0.0,7.0,5,6,False,test
+2026-03-08,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,2,2,False,test
+2026-03-09,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-10,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-03-11,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-03-12,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-13,Femme Footwear,Femme Footwear Modern Legend,0.0,1.0,-1.0,1,1,False,test
+2026-03-14,Femme Footwear,Femme Footwear Modern Legend,7.0,0.0,7.0,6,7,False,test
+2026-03-15,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,3,3,False,test
+2026-03-16,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-03-17,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-03-18,Femme Footwear,Femme Footwear Modern Legend,3.0,1.0,2.0,3,3,False,test
+2026-03-19,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,3,3,False,test
+2026-03-20,Femme Footwear,Femme Footwear Modern Legend,0.0,1.0,-1.0,1,1,False,test
+2026-03-21,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,1,2,False,test
+2026-03-22,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-23,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-24,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-25,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-26,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-27,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-28,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-29,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-30,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-03-31,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-01,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,3,3,False,test
+2026-04-02,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-03,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-04,Femme Footwear,Femme Footwear Modern Legend,4.0,0.0,4.0,4,3,False,test
+2026-04-05,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-06,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-07,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-08,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-09,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-10,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-11,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,3,3,False,test
+2026-04-12,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-13,Femme Footwear,Femme Footwear Modern Legend,3.0,0.0,3.0,3,3,False,test
+2026-04-14,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-16,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-17,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-18,Femme Footwear,Femme Footwear Modern Legend,3.0,1.0,2.0,4,3,False,test
+2026-04-19,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-20,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-21,Femme Footwear,Femme Footwear Modern Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-23,Femme Footwear,Femme Footwear Modern Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-24,Femme Footwear,Femme Footwear Modern Legend,1.0,0.0,1.0,1,1,False,test
+2026-02-20,Femme Footwear,Femme Footwear Retro Legend,9.0,2.0,7.0,8,7,False,test
+2026-02-21,Femme Footwear,Femme Footwear Retro Legend,12.0,4.0,8.0,10,11,False,test
+2026-02-22,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,3,3,False,test
+2026-02-23,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,2,3,False,test
+2026-02-24,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-02-25,Femme Footwear,Femme Footwear Retro Legend,6.0,2.0,4.0,5,8,False,test
+2026-02-26,Femme Footwear,Femme Footwear Retro Legend,7.0,2.0,5.0,7,7,False,test
+2026-02-27,Femme Footwear,Femme Footwear Retro Legend,11.0,1.0,10.0,6,8,False,test
+2026-02-28,Femme Footwear,Femme Footwear Retro Legend,13.0,0.0,13.0,8,10,False,test
+2026-03-01,Femme Footwear,Femme Footwear Retro Legend,9.0,1.0,8.0,7,6,False,test
+2026-03-02,Femme Footwear,Femme Footwear Retro Legend,7.0,0.0,7.0,6,6,False,test
+2026-03-03,Femme Footwear,Femme Footwear Retro Legend,2.0,1.0,1.0,2,3,False,test
+2026-03-04,Femme Footwear,Femme Footwear Retro Legend,7.0,0.0,7.0,5,5,False,test
+2026-03-05,Femme Footwear,Femme Footwear Retro Legend,6.0,3.0,3.0,6,7,False,test
+2026-03-06,Femme Footwear,Femme Footwear Retro Legend,6.0,0.0,6.0,5,6,False,test
+2026-03-07,Femme Footwear,Femme Footwear Retro Legend,8.0,0.0,8.0,7,6,False,test
+2026-03-08,Femme Footwear,Femme Footwear Retro Legend,3.0,1.0,2.0,3,2,False,test
+2026-03-09,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,2,3,False,test
+2026-03-10,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,3,3,False,test
+2026-03-11,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-12,Femme Footwear,Femme Footwear Retro Legend,5.0,0.0,5.0,5,5,False,test
+2026-03-13,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-14,Femme Footwear,Femme Footwear Retro Legend,6.0,1.0,5.0,6,5,False,test
+2026-03-15,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-03-16,Femme Footwear,Femme Footwear Retro Legend,0.0,1.0,-1.0,1,1,False,test
+2026-03-17,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-18,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,3,3,False,test
+2026-03-19,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,2,3,False,test
+2026-03-20,Femme Footwear,Femme Footwear Retro Legend,4.0,0.0,4.0,4,4,False,test
+2026-03-21,Femme Footwear,Femme Footwear Retro Legend,7.0,1.0,6.0,6,6,False,test
+2026-03-22,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-23,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-24,Femme Footwear,Femme Footwear Retro Legend,0.0,1.0,-1.0,1,1,False,test
+2026-03-25,Femme Footwear,Femme Footwear Retro Legend,1.0,1.0,0.0,2,2,False,test
+2026-03-26,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-03-27,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-03-28,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-29,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-30,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-31,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-01,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,3,3,False,test
+2026-04-02,Femme Footwear,Femme Footwear Retro Legend,4.0,0.0,4.0,4,3,False,test
+2026-04-03,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,2,3,False,test
+2026-04-04,Femme Footwear,Femme Footwear Retro Legend,5.0,0.0,5.0,4,5,False,test
+2026-04-05,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,3,3,False,test
+2026-04-06,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-07,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-08,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-09,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-10,Femme Footwear,Femme Footwear Retro Legend,3.0,0.0,3.0,3,2,False,test
+2026-04-11,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-12,Femme Footwear,Femme Footwear Retro Legend,3.0,1.0,2.0,3,4,False,test
+2026-04-13,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-14,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Femme Footwear,Femme Footwear Retro Legend,0.0,1.0,-1.0,1,1,False,test
+2026-04-16,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-17,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-18,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-19,Femme Footwear,Femme Footwear Retro Legend,2.0,1.0,1.0,2,2,False,test
+2026-04-20,Femme Footwear,Femme Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-21,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-22,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-23,Femme Footwear,Femme Footwear Retro Legend,1.0,0.0,1.0,1,1,False,test
+2026-04-24,Femme Footwear,Femme Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-02-19,Femme Footwear,Femme Footwear Trailblazer,45.0,1.0,44.0,42,24,False,test
+2026-02-20,Femme Footwear,Femme Footwear Trailblazer,62.0,3.0,59.0,53,26,False,test
+2026-02-21,Femme Footwear,Femme Footwear Trailblazer,88.0,6.0,82.0,74,33,False,test
+2026-02-22,Femme Footwear,Femme Footwear Trailblazer,47.0,6.0,41.0,45,26,False,test
+2026-02-23,Femme Footwear,Femme Footwear Trailblazer,14.0,1.0,13.0,14,9,False,test
+2026-02-24,Femme Footwear,Femme Footwear Trailblazer,33.0,3.0,30.0,30,19,False,test
+2026-02-25,Femme Footwear,Femme Footwear Trailblazer,42.0,2.0,40.0,40,26,False,test
+2026-02-26,Femme Footwear,Femme Footwear Trailblazer,55.0,1.0,54.0,51,26,False,test
+2026-02-27,Femme Footwear,Femme Footwear Trailblazer,71.0,4.0,67.0,61,30,False,test
+2026-02-28,Femme Footwear,Femme Footwear Trailblazer,114.0,5.0,109.0,88,35,False,test
+2026-03-01,Femme Footwear,Femme Footwear Trailblazer,55.0,0.0,55.0,48,26,False,test
+2026-03-02,Femme Footwear,Femme Footwear Trailblazer,38.0,5.0,33.0,36,22,False,test
+2026-03-03,Femme Footwear,Femme Footwear Trailblazer,38.0,3.0,35.0,36,22,False,test
+2026-03-04,Femme Footwear,Femme Footwear Trailblazer,44.0,4.0,40.0,36,26,False,test
+2026-03-05,Femme Footwear,Femme Footwear Trailblazer,63.0,1.0,62.0,52,31,False,test
+2026-03-06,Femme Footwear,Femme Footwear Trailblazer,61.0,1.0,60.0,54,27,False,test
+2026-03-07,Femme Footwear,Femme Footwear Trailblazer,63.0,8.0,55.0,57,30,False,test
+2026-03-08,Femme Footwear,Femme Footwear Trailblazer,46.0,2.0,44.0,43,20,False,test
+2026-03-09,Femme Footwear,Femme Footwear Trailblazer,34.0,3.0,31.0,32,21,False,test
+2026-03-10,Femme Footwear,Femme Footwear Trailblazer,45.0,7.0,38.0,45,26,False,test
+2026-03-11,Femme Footwear,Femme Footwear Trailblazer,43.0,3.0,40.0,41,24,False,test
+2026-03-12,Femme Footwear,Femme Footwear Trailblazer,59.0,7.0,52.0,55,27,False,test
+2026-03-13,Femme Footwear,Femme Footwear Trailblazer,81.0,8.0,73.0,71,28,False,test
+2026-03-14,Femme Footwear,Femme Footwear Trailblazer,105.0,4.0,101.0,83,37,False,test
+2026-03-15,Femme Footwear,Femme Footwear Trailblazer,66.0,5.0,61.0,52,31,False,test
+2026-03-16,Femme Footwear,Femme Footwear Trailblazer,37.0,2.0,35.0,33,26,False,test
+2026-03-17,Femme Footwear,Femme Footwear Trailblazer,41.0,5.0,36.0,40,28,False,test
+2026-03-18,Femme Footwear,Femme Footwear Trailblazer,48.0,2.0,46.0,46,25,False,test
+2026-03-19,Femme Footwear,Femme Footwear Trailblazer,39.0,4.0,35.0,40,21,False,test
+2026-03-20,Femme Footwear,Femme Footwear Trailblazer,58.0,3.0,55.0,52,29,False,test
+2026-03-21,Femme Footwear,Femme Footwear Trailblazer,78.0,8.0,70.0,66,33,False,test
+2026-03-22,Femme Footwear,Femme Footwear Trailblazer,60.0,5.0,55.0,53,30,False,test
+2026-03-23,Femme Footwear,Femme Footwear Trailblazer,23.0,0.0,23.0,22,16,False,test
+2026-03-24,Femme Footwear,Femme Footwear Trailblazer,25.0,2.0,23.0,24,14,False,test
+2026-03-25,Femme Footwear,Femme Footwear Trailblazer,35.0,3.0,32.0,33,24,False,test
+2026-03-26,Femme Footwear,Femme Footwear Trailblazer,37.0,2.0,35.0,34,21,False,test
+2026-03-27,Femme Footwear,Femme Footwear Trailblazer,60.0,3.0,57.0,54,28,False,test
+2026-03-28,Femme Footwear,Femme Footwear Trailblazer,73.0,5.0,68.0,61,30,False,test
+2026-03-29,Femme Footwear,Femme Footwear Trailblazer,30.0,3.0,27.0,31,22,False,test
+2026-03-30,Femme Footwear,Femme Footwear Trailblazer,26.0,3.0,23.0,27,17,False,test
+2026-03-31,Femme Footwear,Femme Footwear Trailblazer,42.0,5.0,37.0,43,23,False,test
+2026-04-01,Femme Footwear,Femme Footwear Trailblazer,46.0,5.0,41.0,42,23,False,test
+2026-04-02,Femme Footwear,Femme Footwear Trailblazer,45.0,1.0,44.0,39,22,False,test
+2026-04-03,Femme Footwear,Femme Footwear Trailblazer,58.0,1.0,57.0,48,29,False,test
+2026-04-04,Femme Footwear,Femme Footwear Trailblazer,73.0,5.0,68.0,60,29,False,test
+2026-04-05,Femme Footwear,Femme Footwear Trailblazer,22.0,2.0,20.0,22,16,False,test
+2026-04-06,Femme Footwear,Femme Footwear Trailblazer,16.0,2.0,14.0,17,14,False,test
+2026-04-07,Femme Footwear,Femme Footwear Trailblazer,13.0,1.0,12.0,13,11,False,test
+2026-04-08,Femme Footwear,Femme Footwear Trailblazer,30.0,6.0,24.0,30,22,False,test
+2026-04-09,Femme Footwear,Femme Footwear Trailblazer,38.0,2.0,36.0,37,23,False,test
+2026-04-10,Femme Footwear,Femme Footwear Trailblazer,34.0,5.0,29.0,34,22,False,test
+2026-04-11,Femme Footwear,Femme Footwear Trailblazer,54.0,7.0,47.0,47,30,False,test
+2026-04-12,Femme Footwear,Femme Footwear Trailblazer,31.0,2.0,29.0,31,19,False,test
+2026-04-13,Femme Footwear,Femme Footwear Trailblazer,21.0,2.0,19.0,23,20,False,test
+2026-04-14,Femme Footwear,Femme Footwear Trailblazer,23.0,0.0,23.0,19,16,False,test
+2026-04-15,Femme Footwear,Femme Footwear Trailblazer,35.0,1.0,34.0,34,21,False,test
+2026-04-16,Femme Footwear,Femme Footwear Trailblazer,34.0,0.0,34.0,32,22,False,test
+2026-04-17,Femme Footwear,Femme Footwear Trailblazer,31.0,3.0,28.0,30,21,False,test
+2026-04-18,Femme Footwear,Femme Footwear Trailblazer,28.0,4.0,24.0,25,24,False,test
+2026-04-19,Femme Footwear,Femme Footwear Trailblazer,33.0,3.0,30.0,33,18,False,test
+2026-04-20,Femme Footwear,Femme Footwear Trailblazer,17.0,3.0,14.0,18,15,False,test
+2026-04-21,Femme Footwear,Femme Footwear Trailblazer,23.0,1.0,22.0,19,18,False,test
+2026-04-22,Femme Footwear,Femme Footwear Trailblazer,18.0,4.0,14.0,20,15,False,test
+2026-04-23,Femme Footwear,Femme Footwear Trailblazer,16.0,3.0,13.0,18,16,False,test
+2026-04-24,Femme Footwear,Femme Footwear Trailblazer,27.0,2.0,25.0,26,15,False,test
+2026-02-19,Junior Apparel,Junior Apparel Cozy Pullovers,22.0,3.0,19.0,21,12,False,test
+2026-02-20,Junior Apparel,Junior Apparel Cozy Pullovers,23.0,1.0,22.0,19,11,False,test
+2026-02-21,Junior Apparel,Junior Apparel Cozy Pullovers,23.0,0.0,23.0,19,10,False,test
+2026-02-22,Junior Apparel,Junior Apparel Cozy Pullovers,8.0,0.0,8.0,8,5,False,test
+2026-02-23,Junior Apparel,Junior Apparel Cozy Pullovers,4.0,0.0,4.0,4,3,False,test
+2026-02-24,Junior Apparel,Junior Apparel Cozy Pullovers,14.0,1.0,13.0,14,9,False,test
+2026-02-25,Junior Apparel,Junior Apparel Cozy Pullovers,14.0,1.0,13.0,15,11,False,test
+2026-02-26,Junior Apparel,Junior Apparel Cozy Pullovers,17.0,0.0,17.0,16,8,False,test
+2026-02-27,Junior Apparel,Junior Apparel Cozy Pullovers,26.0,2.0,24.0,23,12,False,test
+2026-02-28,Junior Apparel,Junior Apparel Cozy Pullovers,41.0,2.0,39.0,27,12,False,test
+2026-03-01,Junior Apparel,Junior Apparel Cozy Pullovers,23.0,0.0,23.0,23,13,False,test
+2026-03-02,Junior Apparel,Junior Apparel Cozy Pullovers,12.0,1.0,11.0,12,8,False,test
+2026-03-03,Junior Apparel,Junior Apparel Cozy Pullovers,10.0,1.0,9.0,10,6,False,test
+2026-03-04,Junior Apparel,Junior Apparel Cozy Pullovers,6.0,0.0,6.0,6,5,False,test
+2026-03-05,Junior Apparel,Junior Apparel Cozy Pullovers,9.0,1.0,8.0,7,6,False,test
+2026-03-06,Junior Apparel,Junior Apparel Cozy Pullovers,10.0,1.0,9.0,10,5,False,test
+2026-03-07,Junior Apparel,Junior Apparel Cozy Pullovers,23.0,1.0,22.0,19,9,False,test
+2026-03-08,Junior Apparel,Junior Apparel Cozy Pullovers,8.0,0.0,8.0,8,6,False,test
+2026-03-09,Junior Apparel,Junior Apparel Cozy Pullovers,12.0,1.0,11.0,12,5,False,test
+2026-03-10,Junior Apparel,Junior Apparel Cozy Pullovers,2.0,2.0,0.0,4,4,False,test
+2026-03-11,Junior Apparel,Junior Apparel Cozy Pullovers,8.0,0.0,8.0,8,5,False,test
+2026-03-12,Junior Apparel,Junior Apparel Cozy Pullovers,17.0,1.0,16.0,16,9,False,test
+2026-03-13,Junior Apparel,Junior Apparel Cozy Pullovers,31.0,0.0,31.0,19,8,False,test
+2026-03-14,Junior Apparel,Junior Apparel Cozy Pullovers,40.0,1.0,39.0,35,12,False,test
+2026-03-15,Junior Apparel,Junior Apparel Cozy Pullovers,29.0,1.0,28.0,19,9,False,test
+2026-03-16,Junior Apparel,Junior Apparel Cozy Pullovers,28.0,0.0,28.0,20,10,False,test
+2026-03-17,Junior Apparel,Junior Apparel Cozy Pullovers,20.0,0.0,20.0,15,10,False,test
+2026-03-18,Junior Apparel,Junior Apparel Cozy Pullovers,11.0,0.0,11.0,10,7,False,test
+2026-03-19,Junior Apparel,Junior Apparel Cozy Pullovers,12.0,0.0,12.0,11,8,False,test
+2026-03-20,Junior Apparel,Junior Apparel Cozy Pullovers,22.0,0.0,22.0,17,10,False,test
+2026-03-21,Junior Apparel,Junior Apparel Cozy Pullovers,22.0,0.0,22.0,19,10,False,test
+2026-03-22,Junior Apparel,Junior Apparel Cozy Pullovers,16.0,0.0,16.0,15,8,False,test
+2026-03-23,Junior Apparel,Junior Apparel Cozy Pullovers,23.0,1.0,22.0,16,6,False,test
+2026-03-24,Junior Apparel,Junior Apparel Cozy Pullovers,9.0,1.0,8.0,7,7,False,test
+2026-03-25,Junior Apparel,Junior Apparel Cozy Pullovers,13.0,1.0,12.0,9,6,False,test
+2026-03-26,Junior Apparel,Junior Apparel Cozy Pullovers,8.0,0.0,8.0,8,5,False,test
+2026-03-27,Junior Apparel,Junior Apparel Cozy Pullovers,11.0,0.0,11.0,10,7,False,test
+2026-03-28,Junior Apparel,Junior Apparel Cozy Pullovers,21.0,1.0,20.0,18,10,False,test
+2026-03-29,Junior Apparel,Junior Apparel Cozy Pullovers,12.0,0.0,12.0,12,7,False,test
+2026-03-30,Junior Apparel,Junior Apparel Cozy Pullovers,18.0,0.0,18.0,15,5,False,test
+2026-03-31,Junior Apparel,Junior Apparel Cozy Pullovers,12.0,0.0,12.0,10,5,False,test
+2026-04-01,Junior Apparel,Junior Apparel Cozy Pullovers,12.0,0.0,12.0,10,5,False,test
+2026-04-02,Junior Apparel,Junior Apparel Cozy Pullovers,8.0,1.0,7.0,9,4,False,test
+2026-04-03,Junior Apparel,Junior Apparel Cozy Pullovers,22.0,1.0,21.0,21,9,False,test
+2026-04-04,Junior Apparel,Junior Apparel Cozy Pullovers,20.0,1.0,19.0,18,7,False,test
+2026-04-05,Junior Apparel,Junior Apparel Cozy Pullovers,19.0,2.0,17.0,15,10,False,test
+2026-04-06,Junior Apparel,Junior Apparel Cozy Pullovers,15.0,1.0,14.0,12,6,False,test
+2026-04-07,Junior Apparel,Junior Apparel Cozy Pullovers,5.0,0.0,5.0,5,4,False,test
+2026-04-08,Junior Apparel,Junior Apparel Cozy Pullovers,4.0,1.0,3.0,4,5,False,test
+2026-04-09,Junior Apparel,Junior Apparel Cozy Pullovers,5.0,0.0,5.0,5,5,False,test
+2026-04-10,Junior Apparel,Junior Apparel Cozy Pullovers,13.0,0.0,13.0,12,10,False,test
+2026-04-11,Junior Apparel,Junior Apparel Cozy Pullovers,16.0,0.0,16.0,11,9,False,test
+2026-04-12,Junior Apparel,Junior Apparel Cozy Pullovers,11.0,0.0,11.0,11,6,False,test
+2026-04-13,Junior Apparel,Junior Apparel Cozy Pullovers,1.0,0.0,1.0,1,1,False,test
+2026-04-14,Junior Apparel,Junior Apparel Cozy Pullovers,2.0,0.0,2.0,2,1,False,test
+2026-04-15,Junior Apparel,Junior Apparel Cozy Pullovers,0.0,0.0,0.0,0,0,True,test
+2026-04-16,Junior Apparel,Junior Apparel Cozy Pullovers,6.0,0.0,6.0,6,5,False,test
+2026-04-17,Junior Apparel,Junior Apparel Cozy Pullovers,0.0,0.0,0.0,0,0,True,test
+2026-04-18,Junior Apparel,Junior Apparel Cozy Pullovers,12.0,2.0,10.0,10,7,False,test
+2026-04-19,Junior Apparel,Junior Apparel Cozy Pullovers,5.0,0.0,5.0,5,4,False,test
+2026-04-20,Junior Apparel,Junior Apparel Cozy Pullovers,7.0,0.0,7.0,7,6,False,test
+2026-04-21,Junior Apparel,Junior Apparel Cozy Pullovers,4.0,0.0,4.0,4,4,False,test
+2026-04-22,Junior Apparel,Junior Apparel Cozy Pullovers,2.0,0.0,2.0,2,2,False,test
+2026-04-23,Junior Apparel,Junior Apparel Cozy Pullovers,2.0,0.0,2.0,2,2,False,test
+2026-04-24,Junior Apparel,Junior Apparel Cozy Pullovers,5.0,0.0,5.0,4,4,False,test
+2026-02-19,Junior Apparel,Junior Apparel Cozy Trousers,16.0,1.0,15.0,15,9,False,test
+2026-02-20,Junior Apparel,Junior Apparel Cozy Trousers,16.0,1.0,15.0,14,11,False,test
+2026-02-21,Junior Apparel,Junior Apparel Cozy Trousers,21.0,1.0,20.0,21,10,False,test
+2026-02-22,Junior Apparel,Junior Apparel Cozy Trousers,9.0,0.0,9.0,8,6,False,test
+2026-02-23,Junior Apparel,Junior Apparel Cozy Trousers,4.0,0.0,4.0,4,2,False,test
+2026-02-24,Junior Apparel,Junior Apparel Cozy Trousers,14.0,0.0,14.0,13,8,False,test
+2026-02-25,Junior Apparel,Junior Apparel Cozy Trousers,17.0,1.0,16.0,17,9,False,test
+2026-02-26,Junior Apparel,Junior Apparel Cozy Trousers,11.0,0.0,11.0,11,7,False,test
+2026-02-27,Junior Apparel,Junior Apparel Cozy Trousers,29.0,2.0,27.0,20,10,False,test
+2026-02-28,Junior Apparel,Junior Apparel Cozy Trousers,44.0,1.0,43.0,30,11,False,test
+2026-03-01,Junior Apparel,Junior Apparel Cozy Trousers,20.0,1.0,19.0,20,10,False,test
+2026-03-02,Junior Apparel,Junior Apparel Cozy Trousers,19.0,1.0,18.0,18,11,False,test
+2026-03-03,Junior Apparel,Junior Apparel Cozy Trousers,7.0,2.0,5.0,8,6,False,test
+2026-03-04,Junior Apparel,Junior Apparel Cozy Trousers,6.0,0.0,6.0,6,6,False,test
+2026-03-05,Junior Apparel,Junior Apparel Cozy Trousers,6.0,0.0,6.0,6,4,False,test
+2026-03-06,Junior Apparel,Junior Apparel Cozy Trousers,13.0,0.0,13.0,12,8,False,test
+2026-03-07,Junior Apparel,Junior Apparel Cozy Trousers,15.0,2.0,13.0,16,7,False,test
+2026-03-08,Junior Apparel,Junior Apparel Cozy Trousers,11.0,0.0,11.0,9,5,False,test
+2026-03-09,Junior Apparel,Junior Apparel Cozy Trousers,12.0,2.0,10.0,14,5,False,test
+2026-03-10,Junior Apparel,Junior Apparel Cozy Trousers,7.0,1.0,6.0,8,5,False,test
+2026-03-11,Junior Apparel,Junior Apparel Cozy Trousers,7.0,0.0,7.0,7,4,False,test
+2026-03-12,Junior Apparel,Junior Apparel Cozy Trousers,28.0,0.0,28.0,22,8,False,test
+2026-03-13,Junior Apparel,Junior Apparel Cozy Trousers,27.0,0.0,27.0,17,9,False,test
+2026-03-14,Junior Apparel,Junior Apparel Cozy Trousers,43.0,2.0,41.0,33,15,False,test
+2026-03-15,Junior Apparel,Junior Apparel Cozy Trousers,35.0,2.0,33.0,29,12,False,test
+2026-03-16,Junior Apparel,Junior Apparel Cozy Trousers,21.0,0.0,21.0,20,9,False,test
+2026-03-17,Junior Apparel,Junior Apparel Cozy Trousers,16.0,0.0,16.0,15,8,False,test
+2026-03-18,Junior Apparel,Junior Apparel Cozy Trousers,11.0,0.0,11.0,10,6,False,test
+2026-03-19,Junior Apparel,Junior Apparel Cozy Trousers,14.0,2.0,12.0,14,10,False,test
+2026-03-20,Junior Apparel,Junior Apparel Cozy Trousers,17.0,1.0,16.0,14,12,False,test
+2026-03-21,Junior Apparel,Junior Apparel Cozy Trousers,25.0,0.0,25.0,22,12,False,test
+2026-03-22,Junior Apparel,Junior Apparel Cozy Trousers,16.0,0.0,16.0,13,7,False,test
+2026-03-23,Junior Apparel,Junior Apparel Cozy Trousers,12.0,3.0,9.0,12,7,False,test
+2026-03-24,Junior Apparel,Junior Apparel Cozy Trousers,10.0,0.0,10.0,8,6,False,test
+2026-03-25,Junior Apparel,Junior Apparel Cozy Trousers,27.0,2.0,25.0,18,8,False,test
+2026-03-26,Junior Apparel,Junior Apparel Cozy Trousers,14.0,1.0,13.0,13,7,False,test
+2026-03-27,Junior Apparel,Junior Apparel Cozy Trousers,13.0,0.0,13.0,12,7,False,test
+2026-03-28,Junior Apparel,Junior Apparel Cozy Trousers,16.0,0.0,16.0,14,10,False,test
+2026-03-29,Junior Apparel,Junior Apparel Cozy Trousers,10.0,0.0,10.0,10,5,False,test
+2026-03-30,Junior Apparel,Junior Apparel Cozy Trousers,13.0,0.0,13.0,10,3,False,test
+2026-03-31,Junior Apparel,Junior Apparel Cozy Trousers,11.0,0.0,11.0,11,6,False,test
+2026-04-01,Junior Apparel,Junior Apparel Cozy Trousers,5.0,0.0,5.0,5,3,False,test
+2026-04-02,Junior Apparel,Junior Apparel Cozy Trousers,7.0,1.0,6.0,7,5,False,test
+2026-04-03,Junior Apparel,Junior Apparel Cozy Trousers,18.0,0.0,18.0,17,5,False,test
+2026-04-04,Junior Apparel,Junior Apparel Cozy Trousers,24.0,0.0,24.0,21,13,False,test
+2026-04-05,Junior Apparel,Junior Apparel Cozy Trousers,15.0,2.0,13.0,15,8,False,test
+2026-04-06,Junior Apparel,Junior Apparel Cozy Trousers,7.0,1.0,6.0,8,5,False,test
+2026-04-07,Junior Apparel,Junior Apparel Cozy Trousers,8.0,0.0,8.0,8,5,False,test
+2026-04-08,Junior Apparel,Junior Apparel Cozy Trousers,3.0,2.0,1.0,5,4,False,test
+2026-04-09,Junior Apparel,Junior Apparel Cozy Trousers,7.0,0.0,7.0,6,4,False,test
+2026-04-10,Junior Apparel,Junior Apparel Cozy Trousers,9.0,0.0,9.0,8,8,False,test
+2026-04-11,Junior Apparel,Junior Apparel Cozy Trousers,15.0,0.0,15.0,13,8,False,test
+2026-04-12,Junior Apparel,Junior Apparel Cozy Trousers,6.0,0.0,6.0,6,5,False,test
+2026-04-13,Junior Apparel,Junior Apparel Cozy Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-14,Junior Apparel,Junior Apparel Cozy Trousers,2.0,0.0,2.0,2,2,False,test
+2026-04-15,Junior Apparel,Junior Apparel Cozy Trousers,0.0,0.0,0.0,0,0,True,test
+2026-04-16,Junior Apparel,Junior Apparel Cozy Trousers,6.0,0.0,6.0,5,3,False,test
+2026-04-17,Junior Apparel,Junior Apparel Cozy Trousers,2.0,0.0,2.0,2,1,False,test
+2026-04-18,Junior Apparel,Junior Apparel Cozy Trousers,6.0,2.0,4.0,7,4,False,test
+2026-04-19,Junior Apparel,Junior Apparel Cozy Trousers,6.0,0.0,6.0,6,6,False,test
+2026-04-20,Junior Apparel,Junior Apparel Cozy Trousers,4.0,0.0,4.0,4,3,False,test
+2026-04-21,Junior Apparel,Junior Apparel Cozy Trousers,3.0,0.0,3.0,3,3,False,test
+2026-04-22,Junior Apparel,Junior Apparel Cozy Trousers,3.0,1.0,2.0,3,3,False,test
+2026-04-23,Junior Apparel,Junior Apparel Cozy Trousers,4.0,0.0,4.0,4,4,False,test
+2026-04-24,Junior Apparel,Junior Apparel Cozy Trousers,2.0,0.0,2.0,2,2,False,test
+2026-02-19,Junior Apparel,Junior Apparel Crew Tees,11.0,0.0,11.0,11,6,False,test
+2026-02-20,Junior Apparel,Junior Apparel Crew Tees,11.0,0.0,11.0,11,7,False,test
+2026-02-21,Junior Apparel,Junior Apparel Crew Tees,15.0,1.0,14.0,15,8,False,test
+2026-02-22,Junior Apparel,Junior Apparel Crew Tees,12.0,0.0,12.0,9,5,False,test
+2026-02-23,Junior Apparel,Junior Apparel Crew Tees,4.0,0.0,4.0,4,3,False,test
+2026-02-24,Junior Apparel,Junior Apparel Crew Tees,6.0,0.0,6.0,6,4,False,test
+2026-02-25,Junior Apparel,Junior Apparel Crew Tees,12.0,0.0,12.0,10,6,False,test
+2026-02-26,Junior Apparel,Junior Apparel Crew Tees,12.0,0.0,12.0,11,7,False,test
+2026-02-27,Junior Apparel,Junior Apparel Crew Tees,17.0,1.0,16.0,16,8,False,test
+2026-02-28,Junior Apparel,Junior Apparel Crew Tees,33.0,0.0,33.0,29,11,False,test
+2026-03-01,Junior Apparel,Junior Apparel Crew Tees,17.0,0.0,17.0,15,6,False,test
+2026-03-02,Junior Apparel,Junior Apparel Crew Tees,15.0,1.0,14.0,15,7,False,test
+2026-03-03,Junior Apparel,Junior Apparel Crew Tees,9.0,0.0,9.0,9,8,False,test
+2026-03-04,Junior Apparel,Junior Apparel Crew Tees,5.0,0.0,5.0,5,4,False,test
+2026-03-05,Junior Apparel,Junior Apparel Crew Tees,9.0,0.0,9.0,8,4,False,test
+2026-03-06,Junior Apparel,Junior Apparel Crew Tees,14.0,0.0,14.0,13,7,False,test
+2026-03-07,Junior Apparel,Junior Apparel Crew Tees,23.0,2.0,21.0,24,11,False,test
+2026-03-08,Junior Apparel,Junior Apparel Crew Tees,13.0,0.0,13.0,12,8,False,test
+2026-03-09,Junior Apparel,Junior Apparel Crew Tees,19.0,1.0,18.0,18,9,False,test
+2026-03-10,Junior Apparel,Junior Apparel Crew Tees,10.0,0.0,10.0,10,7,False,test
+2026-03-11,Junior Apparel,Junior Apparel Crew Tees,12.0,0.0,12.0,12,8,False,test
+2026-03-12,Junior Apparel,Junior Apparel Crew Tees,7.0,0.0,7.0,7,5,False,test
+2026-03-13,Junior Apparel,Junior Apparel Crew Tees,26.0,0.0,26.0,24,12,False,test
+2026-03-14,Junior Apparel,Junior Apparel Crew Tees,42.0,0.0,42.0,36,15,False,test
+2026-03-15,Junior Apparel,Junior Apparel Crew Tees,24.0,1.0,23.0,22,9,False,test
+2026-03-16,Junior Apparel,Junior Apparel Crew Tees,18.0,0.0,18.0,18,9,False,test
+2026-03-17,Junior Apparel,Junior Apparel Crew Tees,11.0,0.0,11.0,10,6,False,test
+2026-03-18,Junior Apparel,Junior Apparel Crew Tees,15.0,8.0,7.0,17,9,False,test
+2026-03-19,Junior Apparel,Junior Apparel Crew Tees,18.0,1.0,17.0,17,11,False,test
+2026-03-20,Junior Apparel,Junior Apparel Crew Tees,11.0,2.0,9.0,12,7,False,test
+2026-03-21,Junior Apparel,Junior Apparel Crew Tees,40.0,1.0,39.0,35,14,False,test
+2026-03-22,Junior Apparel,Junior Apparel Crew Tees,15.0,0.0,15.0,13,11,False,test
+2026-03-23,Junior Apparel,Junior Apparel Crew Tees,9.0,0.0,9.0,8,7,False,test
+2026-03-24,Junior Apparel,Junior Apparel Crew Tees,10.0,1.0,9.0,11,7,False,test
+2026-03-25,Junior Apparel,Junior Apparel Crew Tees,14.0,1.0,13.0,15,7,False,test
+2026-03-26,Junior Apparel,Junior Apparel Crew Tees,13.0,1.0,12.0,13,8,False,test
+2026-03-27,Junior Apparel,Junior Apparel Crew Tees,11.0,0.0,11.0,11,6,False,test
+2026-03-28,Junior Apparel,Junior Apparel Crew Tees,19.0,0.0,19.0,17,11,False,test
+2026-03-29,Junior Apparel,Junior Apparel Crew Tees,18.0,1.0,17.0,18,11,False,test
+2026-03-30,Junior Apparel,Junior Apparel Crew Tees,5.0,0.0,5.0,5,5,False,test
+2026-03-31,Junior Apparel,Junior Apparel Crew Tees,14.0,0.0,14.0,13,7,False,test
+2026-04-01,Junior Apparel,Junior Apparel Crew Tees,10.0,0.0,10.0,10,9,False,test
+2026-04-02,Junior Apparel,Junior Apparel Crew Tees,5.0,0.0,5.0,5,5,False,test
+2026-04-03,Junior Apparel,Junior Apparel Crew Tees,38.0,1.0,37.0,33,12,False,test
+2026-04-04,Junior Apparel,Junior Apparel Crew Tees,38.0,0.0,38.0,33,14,False,test
+2026-04-05,Junior Apparel,Junior Apparel Crew Tees,18.0,1.0,17.0,18,10,False,test
+2026-04-06,Junior Apparel,Junior Apparel Crew Tees,11.0,0.0,11.0,11,7,False,test
+2026-04-07,Junior Apparel,Junior Apparel Crew Tees,6.0,0.0,6.0,6,4,False,test
+2026-04-08,Junior Apparel,Junior Apparel Crew Tees,6.0,1.0,5.0,7,5,False,test
+2026-04-09,Junior Apparel,Junior Apparel Crew Tees,10.0,1.0,9.0,10,5,False,test
+2026-04-10,Junior Apparel,Junior Apparel Crew Tees,16.0,1.0,15.0,14,9,False,test
+2026-04-11,Junior Apparel,Junior Apparel Crew Tees,12.0,0.0,12.0,10,9,False,test
+2026-04-12,Junior Apparel,Junior Apparel Crew Tees,9.0,0.0,9.0,9,7,False,test
+2026-04-13,Junior Apparel,Junior Apparel Crew Tees,11.0,0.0,11.0,11,6,False,test
+2026-04-14,Junior Apparel,Junior Apparel Crew Tees,10.0,0.0,10.0,8,8,False,test
+2026-04-15,Junior Apparel,Junior Apparel Crew Tees,8.0,0.0,8.0,8,6,False,test
+2026-04-16,Junior Apparel,Junior Apparel Crew Tees,7.0,2.0,5.0,8,5,False,test
+2026-04-17,Junior Apparel,Junior Apparel Crew Tees,12.0,0.0,12.0,12,7,False,test
+2026-04-18,Junior Apparel,Junior Apparel Crew Tees,16.0,0.0,16.0,15,8,False,test
+2026-04-19,Junior Apparel,Junior Apparel Crew Tees,7.0,1.0,6.0,7,7,False,test
+2026-04-20,Junior Apparel,Junior Apparel Crew Tees,4.0,0.0,4.0,4,1,False,test
+2026-04-21,Junior Apparel,Junior Apparel Crew Tees,6.0,0.0,6.0,6,3,False,test
+2026-04-22,Junior Apparel,Junior Apparel Crew Tees,1.0,0.0,1.0,1,1,False,test
+2026-04-23,Junior Apparel,Junior Apparel Crew Tees,5.0,0.0,5.0,5,4,False,test
+2026-04-24,Junior Apparel,Junior Apparel Crew Tees,4.0,0.0,4.0,4,3,False,test
+2026-02-19,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,1,False,test
+2026-02-20,Junior Apparel,Junior Apparel Crop Pants,0.0,0.0,0.0,0,0,True,test
+2026-02-21,Junior Apparel,Junior Apparel Crop Pants,8.0,0.0,8.0,6,4,False,test
+2026-02-22,Junior Apparel,Junior Apparel Crop Pants,1.0,1.0,0.0,2,1,False,test
+2026-02-23,Junior Apparel,Junior Apparel Crop Pants,1.0,0.0,1.0,1,1,False,test
+2026-02-24,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,2,False,test
+2026-02-25,Junior Apparel,Junior Apparel Crop Pants,4.0,0.0,4.0,4,3,False,test
+2026-02-26,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,3,False,test
+2026-02-27,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,3,False,test
+2026-02-28,Junior Apparel,Junior Apparel Crop Pants,5.0,0.0,5.0,5,5,False,test
+2026-03-01,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,1,False,test
+2026-03-02,Junior Apparel,Junior Apparel Crop Pants,1.0,0.0,1.0,1,1,False,test
+2026-03-03,Junior Apparel,Junior Apparel Crop Pants,0.0,0.0,0.0,0,0,True,test
+2026-03-04,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,2,False,test
+2026-03-05,Junior Apparel,Junior Apparel Crop Pants,0.0,0.0,0.0,0,0,True,test
+2026-03-06,Junior Apparel,Junior Apparel Crop Pants,4.0,0.0,4.0,4,4,False,test
+2026-03-07,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,1,False,test
+2026-03-08,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,1,False,test
+2026-03-09,Junior Apparel,Junior Apparel Crop Pants,1.0,0.0,1.0,1,1,False,test
+2026-03-10,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,3,False,test
+2026-03-11,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,2,False,test
+2026-03-12,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,2,False,test
+2026-03-13,Junior Apparel,Junior Apparel Crop Pants,8.0,0.0,8.0,8,2,False,test
+2026-03-14,Junior Apparel,Junior Apparel Crop Pants,5.0,0.0,5.0,5,4,False,test
+2026-03-15,Junior Apparel,Junior Apparel Crop Pants,8.0,0.0,8.0,7,7,False,test
+2026-03-16,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,3,False,test
+2026-03-17,Junior Apparel,Junior Apparel Crop Pants,0.0,0.0,0.0,0,0,True,test
+2026-03-18,Junior Apparel,Junior Apparel Crop Pants,0.0,0.0,0.0,0,0,True,test
+2026-03-19,Junior Apparel,Junior Apparel Crop Pants,1.0,0.0,1.0,1,1,False,test
+2026-03-20,Junior Apparel,Junior Apparel Crop Pants,4.0,0.0,4.0,4,2,False,test
+2026-03-21,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,3,False,test
+2026-03-22,Junior Apparel,Junior Apparel Crop Pants,5.0,0.0,5.0,5,3,False,test
+2026-03-23,Junior Apparel,Junior Apparel Crop Pants,6.0,0.0,6.0,6,4,False,test
+2026-03-24,Junior Apparel,Junior Apparel Crop Pants,1.0,0.0,1.0,1,1,False,test
+2026-03-25,Junior Apparel,Junior Apparel Crop Pants,10.0,0.0,10.0,6,4,False,test
+2026-03-26,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,1,False,test
+2026-03-27,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,1,False,test
+2026-03-28,Junior Apparel,Junior Apparel Crop Pants,0.0,3.0,-3.0,3,1,False,test
+2026-03-29,Junior Apparel,Junior Apparel Crop Pants,4.0,0.0,4.0,4,2,False,test
+2026-03-30,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,2,False,test
+2026-03-31,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,2,False,test
+2026-04-01,Junior Apparel,Junior Apparel Crop Pants,1.0,0.0,1.0,1,1,False,test
+2026-04-02,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,3,False,test
+2026-04-03,Junior Apparel,Junior Apparel Crop Pants,6.0,1.0,5.0,6,5,False,test
+2026-04-04,Junior Apparel,Junior Apparel Crop Pants,8.0,0.0,8.0,6,6,False,test
+2026-04-05,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,2,False,test
+2026-04-06,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,2,False,test
+2026-04-07,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,1,False,test
+2026-04-08,Junior Apparel,Junior Apparel Crop Pants,1.0,0.0,1.0,1,1,False,test
+2026-04-09,Junior Apparel,Junior Apparel Crop Pants,3.0,0.0,3.0,3,3,False,test
+2026-04-10,Junior Apparel,Junior Apparel Crop Pants,5.0,0.0,5.0,3,3,False,test
+2026-04-11,Junior Apparel,Junior Apparel Crop Pants,7.0,0.0,7.0,7,4,False,test
+2026-04-12,Junior Apparel,Junior Apparel Crop Pants,5.0,1.0,4.0,6,4,False,test
+2026-04-13,Junior Apparel,Junior Apparel Crop Pants,0.0,0.0,0.0,0,0,True,test
+2026-04-14,Junior Apparel,Junior Apparel Crop Pants,5.0,0.0,5.0,4,3,False,test
+2026-04-15,Junior Apparel,Junior Apparel Crop Pants,6.0,0.0,6.0,5,4,False,test
+2026-04-16,Junior Apparel,Junior Apparel Crop Pants,4.0,0.0,4.0,4,3,False,test
+2026-04-17,Junior Apparel,Junior Apparel Crop Pants,8.0,0.0,8.0,7,4,False,test
+2026-04-18,Junior Apparel,Junior Apparel Crop Pants,4.0,0.0,4.0,4,4,False,test
+2026-04-19,Junior Apparel,Junior Apparel Crop Pants,1.0,1.0,0.0,2,2,False,test
+2026-04-20,Junior Apparel,Junior Apparel Crop Pants,5.0,0.0,5.0,5,2,False,test
+2026-04-21,Junior Apparel,Junior Apparel Crop Pants,3.0,1.0,2.0,4,3,False,test
+2026-04-22,Junior Apparel,Junior Apparel Crop Pants,2.0,0.0,2.0,2,2,False,test
+2026-04-23,Junior Apparel,Junior Apparel Crop Pants,10.0,0.0,10.0,8,5,False,test
+2026-04-24,Junior Apparel,Junior Apparel Crop Pants,5.0,0.0,5.0,5,3,False,test
+2026-02-19,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-02-20,Junior Apparel,Junior Apparel Denim Classics,7.0,0.0,7.0,6,5,False,test
+2026-02-21,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,2,False,test
+2026-02-22,Junior Apparel,Junior Apparel Denim Classics,4.0,0.0,4.0,3,3,False,test
+2026-02-23,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,1,False,test
+2026-02-24,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,3,False,test
+2026-02-25,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,3,False,test
+2026-02-26,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-02-27,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,2,False,test
+2026-02-28,Junior Apparel,Junior Apparel Denim Classics,6.0,0.0,6.0,6,3,False,test
+2026-03-01,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,3,False,test
+2026-03-02,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-03-03,Junior Apparel,Junior Apparel Denim Classics,4.0,0.0,4.0,3,2,False,test
+2026-03-04,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,2,3,False,test
+2026-03-05,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-03-06,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-03-07,Junior Apparel,Junior Apparel Denim Classics,6.0,0.0,6.0,6,3,False,test
+2026-03-08,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,2,False,test
+2026-03-09,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-03-10,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-03-11,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-03-12,Junior Apparel,Junior Apparel Denim Classics,4.0,1.0,3.0,4,2,False,test
+2026-03-13,Junior Apparel,Junior Apparel Denim Classics,4.0,0.0,4.0,2,4,False,test
+2026-03-14,Junior Apparel,Junior Apparel Denim Classics,3.0,3.0,0.0,6,2,False,test
+2026-03-15,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,3,False,test
+2026-03-16,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,2,False,test
+2026-03-17,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-03-18,Junior Apparel,Junior Apparel Denim Classics,3.0,1.0,2.0,3,1,False,test
+2026-03-19,Junior Apparel,Junior Apparel Denim Classics,2.0,1.0,1.0,3,3,False,test
+2026-03-20,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,2,False,test
+2026-03-21,Junior Apparel,Junior Apparel Denim Classics,4.0,0.0,4.0,4,3,False,test
+2026-03-22,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-03-23,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-03-24,Junior Apparel,Junior Apparel Denim Classics,4.0,0.0,4.0,4,3,False,test
+2026-03-25,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,2,False,test
+2026-03-26,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-03-27,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,1,False,test
+2026-03-28,Junior Apparel,Junior Apparel Denim Classics,8.0,0.0,8.0,7,6,False,test
+2026-03-29,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,1,False,test
+2026-03-30,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,2,False,test
+2026-03-31,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-04-01,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-04-02,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,2,False,test
+2026-04-03,Junior Apparel,Junior Apparel Denim Classics,8.0,1.0,7.0,9,7,False,test
+2026-04-04,Junior Apparel,Junior Apparel Denim Classics,11.0,0.0,11.0,9,6,False,test
+2026-04-05,Junior Apparel,Junior Apparel Denim Classics,6.0,0.0,6.0,6,4,False,test
+2026-04-06,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-04-07,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-04-08,Junior Apparel,Junior Apparel Denim Classics,2.0,0.0,2.0,2,2,False,test
+2026-04-09,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-04-10,Junior Apparel,Junior Apparel Denim Classics,4.0,0.0,4.0,4,3,False,test
+2026-04-11,Junior Apparel,Junior Apparel Denim Classics,4.0,0.0,4.0,4,4,False,test
+2026-04-12,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-04-13,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,2,False,test
+2026-04-14,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-04-16,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-04-17,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-04-18,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,3,False,test
+2026-04-19,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-04-20,Junior Apparel,Junior Apparel Denim Classics,3.0,0.0,3.0,3,2,False,test
+2026-04-21,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-04-23,Junior Apparel,Junior Apparel Denim Classics,0.0,0.0,0.0,0,0,True,test
+2026-04-24,Junior Apparel,Junior Apparel Denim Classics,1.0,0.0,1.0,1,1,False,test
+2026-02-18,Junior Apparel,Junior Apparel Gift Bundles,19.0,0.0,19.0,13,1,False,test
+2026-02-19,Junior Apparel,Junior Apparel Gift Bundles,20.0,0.0,20.0,14,3,False,test
+2026-02-20,Junior Apparel,Junior Apparel Gift Bundles,4.0,0.0,4.0,4,3,False,test
+2026-02-21,Junior Apparel,Junior Apparel Gift Bundles,13.0,6.0,7.0,14,4,False,test
+2026-02-22,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-02-23,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-02-24,Junior Apparel,Junior Apparel Gift Bundles,6.0,0.0,6.0,6,4,False,test
+2026-02-25,Junior Apparel,Junior Apparel Gift Bundles,3.0,0.0,3.0,3,3,False,test
+2026-02-26,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-02-27,Junior Apparel,Junior Apparel Gift Bundles,6.0,0.0,6.0,6,4,False,test
+2026-02-28,Junior Apparel,Junior Apparel Gift Bundles,8.0,0.0,8.0,8,6,False,test
+2026-03-01,Junior Apparel,Junior Apparel Gift Bundles,5.0,0.0,5.0,5,4,False,test
+2026-03-02,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-03-03,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-03-04,Junior Apparel,Junior Apparel Gift Bundles,4.0,0.0,4.0,4,4,False,test
+2026-03-05,Junior Apparel,Junior Apparel Gift Bundles,8.0,0.0,8.0,8,4,False,test
+2026-03-06,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-03-07,Junior Apparel,Junior Apparel Gift Bundles,2.0,0.0,2.0,2,1,False,test
+2026-03-08,Junior Apparel,Junior Apparel Gift Bundles,3.0,0.0,3.0,3,2,False,test
+2026-03-09,Junior Apparel,Junior Apparel Gift Bundles,6.0,0.0,6.0,6,6,False,test
+2026-03-10,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-03-11,Junior Apparel,Junior Apparel Gift Bundles,4.0,0.0,4.0,4,2,False,test
+2026-03-12,Junior Apparel,Junior Apparel Gift Bundles,7.0,0.0,7.0,7,6,False,test
+2026-03-13,Junior Apparel,Junior Apparel Gift Bundles,33.0,0.0,33.0,24,6,False,test
+2026-03-14,Junior Apparel,Junior Apparel Gift Bundles,35.0,0.0,35.0,25,10,False,test
+2026-03-15,Junior Apparel,Junior Apparel Gift Bundles,6.0,2.0,4.0,5,3,False,test
+2026-03-16,Junior Apparel,Junior Apparel Gift Bundles,5.0,0.0,5.0,4,3,False,test
+2026-03-17,Junior Apparel,Junior Apparel Gift Bundles,8.0,0.0,8.0,6,2,False,test
+2026-03-18,Junior Apparel,Junior Apparel Gift Bundles,7.0,0.0,7.0,7,3,False,test
+2026-03-19,Junior Apparel,Junior Apparel Gift Bundles,14.0,0.0,14.0,13,4,False,test
+2026-03-20,Junior Apparel,Junior Apparel Gift Bundles,7.0,0.0,7.0,7,6,False,test
+2026-03-21,Junior Apparel,Junior Apparel Gift Bundles,31.0,0.0,31.0,23,7,False,test
+2026-03-22,Junior Apparel,Junior Apparel Gift Bundles,13.0,0.0,13.0,8,3,False,test
+2026-03-23,Junior Apparel,Junior Apparel Gift Bundles,12.0,0.0,12.0,10,5,False,test
+2026-03-24,Junior Apparel,Junior Apparel Gift Bundles,8.0,0.0,8.0,8,5,False,test
+2026-03-25,Junior Apparel,Junior Apparel Gift Bundles,14.0,0.0,14.0,12,3,False,test
+2026-03-26,Junior Apparel,Junior Apparel Gift Bundles,7.0,0.0,7.0,6,5,False,test
+2026-03-27,Junior Apparel,Junior Apparel Gift Bundles,14.0,0.0,14.0,11,3,False,test
+2026-03-28,Junior Apparel,Junior Apparel Gift Bundles,21.0,0.0,21.0,17,4,False,test
+2026-03-29,Junior Apparel,Junior Apparel Gift Bundles,9.0,0.0,9.0,9,5,False,test
+2026-03-30,Junior Apparel,Junior Apparel Gift Bundles,7.0,0.0,7.0,7,5,False,test
+2026-03-31,Junior Apparel,Junior Apparel Gift Bundles,15.0,0.0,15.0,11,5,False,test
+2026-04-01,Junior Apparel,Junior Apparel Gift Bundles,6.0,0.0,6.0,6,2,False,test
+2026-04-02,Junior Apparel,Junior Apparel Gift Bundles,6.0,0.0,6.0,6,4,False,test
+2026-04-03,Junior Apparel,Junior Apparel Gift Bundles,11.0,0.0,11.0,10,5,False,test
+2026-04-04,Junior Apparel,Junior Apparel Gift Bundles,21.0,0.0,21.0,15,6,False,test
+2026-04-05,Junior Apparel,Junior Apparel Gift Bundles,6.0,0.0,6.0,6,3,False,test
+2026-04-06,Junior Apparel,Junior Apparel Gift Bundles,34.0,0.0,34.0,18,3,False,test
+2026-04-07,Junior Apparel,Junior Apparel Gift Bundles,9.0,0.0,9.0,7,3,False,test
+2026-04-08,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-04-09,Junior Apparel,Junior Apparel Gift Bundles,2.0,0.0,2.0,2,2,False,test
+2026-04-10,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-04-11,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-04-12,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-04-13,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-04-14,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Junior Apparel,Junior Apparel Gift Bundles,1.0,0.0,1.0,1,1,False,test
+2026-04-16,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-04-17,Junior Apparel,Junior Apparel Gift Bundles,2.0,0.0,2.0,2,2,False,test
+2026-04-18,Junior Apparel,Junior Apparel Gift Bundles,3.0,0.0,3.0,2,3,False,test
+2026-04-19,Junior Apparel,Junior Apparel Gift Bundles,3.0,1.0,2.0,4,3,False,test
+2026-04-20,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-04-21,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Junior Apparel,Junior Apparel Gift Bundles,0.0,0.0,0.0,0,0,True,test
+2026-04-23,Junior Apparel,Junior Apparel Gift Bundles,2.0,0.0,2.0,2,2,False,test
+2026-02-17,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-02-18,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-02-19,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-02-20,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-02-21,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-02-22,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-02-23,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-02-24,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-02-25,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,1,1,False,test
+2026-02-26,Junior Apparel,Junior Apparel Light Shells,1.0,1.0,0.0,2,1,False,test
+2026-02-27,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-02-28,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-01,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-02,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-03,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-04,Junior Apparel,Junior Apparel Light Shells,3.0,0.0,3.0,3,2,False,test
+2026-03-05,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-06,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-07,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,1,False,test
+2026-03-08,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-09,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-10,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-03-11,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-12,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-03-13,Junior Apparel,Junior Apparel Light Shells,6.0,0.0,6.0,5,4,False,test
+2026-03-14,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-03-15,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,2,False,test
+2026-03-16,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-03-17,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-03-18,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,1,False,test
+2026-03-19,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,1,False,test
+2026-03-20,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,2,False,test
+2026-03-21,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,2,False,test
+2026-03-22,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,1,False,test
+2026-03-23,Junior Apparel,Junior Apparel Light Shells,4.0,0.0,4.0,2,3,False,test
+2026-03-24,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-25,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-26,Junior Apparel,Junior Apparel Light Shells,3.0,1.0,2.0,3,2,False,test
+2026-03-27,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-28,Junior Apparel,Junior Apparel Light Shells,3.0,0.0,3.0,2,1,False,test
+2026-03-29,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-30,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-31,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-01,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-02,Junior Apparel,Junior Apparel Light Shells,3.0,0.0,3.0,3,1,False,test
+2026-04-03,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-04,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-05,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,2,False,test
+2026-04-06,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-07,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-08,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-09,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-10,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-11,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-12,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-13,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-14,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-16,Junior Apparel,Junior Apparel Light Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-17,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-18,Junior Apparel,Junior Apparel Light Shells,3.0,0.0,3.0,3,1,False,test
+2026-04-19,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-20,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-21,Junior Apparel,Junior Apparel Light Shells,2.0,0.0,2.0,2,1,False,test
+2026-04-22,Junior Apparel,Junior Apparel Light Shells,1.0,0.0,1.0,1,1,False,test
+2026-02-13,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-02-14,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-02-15,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-02-16,Junior Apparel,Junior Apparel Miscellany,2.0,1.0,1.0,2,2,False,test
+2026-02-17,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-02-18,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-02-19,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-02-20,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-02-21,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-02-22,Junior Apparel,Junior Apparel Miscellany,2.0,1.0,1.0,3,2,False,test
+2026-02-23,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-02-24,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-02-25,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-02-26,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-02-27,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-02-28,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-01,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-02,Junior Apparel,Junior Apparel Miscellany,2.0,0.0,2.0,2,2,False,test
+2026-03-03,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-04,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-05,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-06,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-07,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-08,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-09,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-10,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-11,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-12,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-13,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-14,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-15,Junior Apparel,Junior Apparel Miscellany,3.0,0.0,3.0,3,2,False,test
+2026-03-16,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-17,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-18,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-19,Junior Apparel,Junior Apparel Miscellany,2.0,0.0,2.0,2,1,False,test
+2026-03-20,Junior Apparel,Junior Apparel Miscellany,2.0,0.0,2.0,2,2,False,test
+2026-03-21,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-22,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-23,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-24,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-25,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-26,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-27,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-03-28,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-29,Junior Apparel,Junior Apparel Miscellany,2.0,0.0,2.0,2,2,False,test
+2026-03-30,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-03-31,Junior Apparel,Junior Apparel Miscellany,2.0,0.0,2.0,2,2,False,test
+2026-04-01,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-02,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-03,Junior Apparel,Junior Apparel Miscellany,2.0,0.0,2.0,2,1,False,test
+2026-04-04,Junior Apparel,Junior Apparel Miscellany,3.0,0.0,3.0,3,3,False,test
+2026-04-05,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-04-06,Junior Apparel,Junior Apparel Miscellany,1.0,0.0,1.0,1,1,False,test
+2026-04-07,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-08,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-09,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-10,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-11,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-12,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-13,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-14,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Junior Apparel,Junior Apparel Miscellany,0.0,0.0,0.0,0,0,True,test
+2026-04-16,Junior Apparel,Junior Apparel Miscellany,3.0,0.0,3.0,2,2,False,test
+2026-03-15,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-16,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-17,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-18,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-19,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-20,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-21,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-22,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-23,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-24,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-25,Junior Apparel,Junior Apparel Outer Shells,1.0,0.0,1.0,1,1,False,test
+2026-03-26,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-27,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-28,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-29,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-30,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-03-31,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-01,Junior Apparel,Junior Apparel Outer Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-02,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-03,Junior Apparel,Junior Apparel Outer Shells,1.0,1.0,0.0,2,1,False,test
+2026-04-04,Junior Apparel,Junior Apparel Outer Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-05,Junior Apparel,Junior Apparel Outer Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-06,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-07,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-08,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-09,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-10,Junior Apparel,Junior Apparel Outer Shells,1.0,0.0,1.0,1,1,False,test
+2026-04-11,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-12,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-13,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-14,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-15,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-16,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-17,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-18,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-19,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-20,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-21,Junior Apparel,Junior Apparel Outer Shells,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Junior Apparel,Junior Apparel Outer Shells,1.0,0.0,1.0,1,1,False,test
+2026-02-19,Junior Apparel,Junior Apparel Printed Tees,20.0,0.0,20.0,11,3,False,test
+2026-02-20,Junior Apparel,Junior Apparel Printed Tees,8.0,0.0,8.0,7,3,False,test
+2026-02-21,Junior Apparel,Junior Apparel Printed Tees,14.0,0.0,14.0,12,6,False,test
+2026-02-22,Junior Apparel,Junior Apparel Printed Tees,4.0,0.0,4.0,4,3,False,test
+2026-02-23,Junior Apparel,Junior Apparel Printed Tees,1.0,1.0,0.0,2,2,False,test
+2026-02-24,Junior Apparel,Junior Apparel Printed Tees,4.0,0.0,4.0,4,3,False,test
+2026-02-25,Junior Apparel,Junior Apparel Printed Tees,11.0,0.0,11.0,9,7,False,test
+2026-02-26,Junior Apparel,Junior Apparel Printed Tees,8.0,0.0,8.0,7,5,False,test
+2026-02-27,Junior Apparel,Junior Apparel Printed Tees,8.0,0.0,8.0,7,7,False,test
+2026-02-28,Junior Apparel,Junior Apparel Printed Tees,18.0,0.0,18.0,16,9,False,test
+2026-03-01,Junior Apparel,Junior Apparel Printed Tees,16.0,0.0,16.0,13,7,False,test
+2026-03-02,Junior Apparel,Junior Apparel Printed Tees,5.0,0.0,5.0,5,4,False,test
+2026-03-03,Junior Apparel,Junior Apparel Printed Tees,10.0,0.0,10.0,9,6,False,test
+2026-03-04,Junior Apparel,Junior Apparel Printed Tees,10.0,0.0,10.0,10,5,False,test
+2026-03-05,Junior Apparel,Junior Apparel Printed Tees,2.0,0.0,2.0,2,2,False,test
+2026-03-06,Junior Apparel,Junior Apparel Printed Tees,13.0,0.0,13.0,13,5,False,test
+2026-03-07,Junior Apparel,Junior Apparel Printed Tees,13.0,0.0,13.0,11,5,False,test
+2026-03-08,Junior Apparel,Junior Apparel Printed Tees,2.0,0.0,2.0,2,1,False,test
+2026-03-09,Junior Apparel,Junior Apparel Printed Tees,8.0,0.0,8.0,8,5,False,test
+2026-03-10,Junior Apparel,Junior Apparel Printed Tees,6.0,0.0,6.0,5,2,False,test
+2026-03-11,Junior Apparel,Junior Apparel Printed Tees,5.0,0.0,5.0,5,2,False,test
+2026-03-12,Junior Apparel,Junior Apparel Printed Tees,9.0,0.0,9.0,8,5,False,test
+2026-03-13,Junior Apparel,Junior Apparel Printed Tees,14.0,0.0,14.0,13,6,False,test
+2026-03-14,Junior Apparel,Junior Apparel Printed Tees,39.0,0.0,39.0,30,11,False,test
+2026-03-15,Junior Apparel,Junior Apparel Printed Tees,12.0,0.0,12.0,10,5,False,test
+2026-03-16,Junior Apparel,Junior Apparel Printed Tees,9.0,0.0,9.0,8,6,False,test
+2026-03-17,Junior Apparel,Junior Apparel Printed Tees,9.0,0.0,9.0,8,4,False,test
+2026-03-18,Junior Apparel,Junior Apparel Printed Tees,18.0,0.0,18.0,16,6,False,test
+2026-03-19,Junior Apparel,Junior Apparel Printed Tees,14.0,0.0,14.0,12,6,False,test
+2026-03-20,Junior Apparel,Junior Apparel Printed Tees,16.0,0.0,16.0,14,6,False,test
+2026-03-21,Junior Apparel,Junior Apparel Printed Tees,35.0,0.0,35.0,26,13,False,test
+2026-03-22,Junior Apparel,Junior Apparel Printed Tees,11.0,0.0,11.0,10,6,False,test
+2026-03-23,Junior Apparel,Junior Apparel Printed Tees,10.0,0.0,10.0,10,6,False,test
+2026-03-24,Junior Apparel,Junior Apparel Printed Tees,10.0,0.0,10.0,10,5,False,test
+2026-03-25,Junior Apparel,Junior Apparel Printed Tees,15.0,1.0,14.0,12,5,False,test
+2026-03-26,Junior Apparel,Junior Apparel Printed Tees,10.0,0.0,10.0,8,6,False,test
+2026-03-27,Junior Apparel,Junior Apparel Printed Tees,11.0,0.0,11.0,10,5,False,test
+2026-03-28,Junior Apparel,Junior Apparel Printed Tees,27.0,0.0,27.0,21,11,False,test
+2026-03-29,Junior Apparel,Junior Apparel Printed Tees,10.0,0.0,10.0,9,7,False,test
+2026-03-30,Junior Apparel,Junior Apparel Printed Tees,8.0,0.0,8.0,8,4,False,test
+2026-03-31,Junior Apparel,Junior Apparel Printed Tees,14.0,0.0,14.0,13,4,False,test
+2026-04-01,Junior Apparel,Junior Apparel Printed Tees,14.0,0.0,14.0,12,6,False,test
+2026-04-02,Junior Apparel,Junior Apparel Printed Tees,14.0,0.0,14.0,12,4,False,test
+2026-04-03,Junior Apparel,Junior Apparel Printed Tees,17.0,0.0,17.0,14,7,False,test
+2026-04-04,Junior Apparel,Junior Apparel Printed Tees,20.0,0.0,20.0,17,9,False,test
+2026-04-05,Junior Apparel,Junior Apparel Printed Tees,14.0,0.0,14.0,11,6,False,test
+2026-04-06,Junior Apparel,Junior Apparel Printed Tees,4.0,0.0,4.0,4,4,False,test
+2026-04-07,Junior Apparel,Junior Apparel Printed Tees,15.0,0.0,15.0,14,4,False,test
+2026-04-08,Junior Apparel,Junior Apparel Printed Tees,6.0,0.0,6.0,5,5,False,test
+2026-04-09,Junior Apparel,Junior Apparel Printed Tees,4.0,0.0,4.0,4,2,False,test
+2026-04-10,Junior Apparel,Junior Apparel Printed Tees,11.0,0.0,11.0,11,6,False,test
+2026-04-11,Junior Apparel,Junior Apparel Printed Tees,12.0,0.0,12.0,11,7,False,test
+2026-04-12,Junior Apparel,Junior Apparel Printed Tees,16.0,0.0,16.0,15,8,False,test
+2026-04-13,Junior Apparel,Junior Apparel Printed Tees,8.0,0.0,8.0,8,2,False,test
+2026-04-14,Junior Apparel,Junior Apparel Printed Tees,10.0,0.0,10.0,10,5,False,test
+2026-04-15,Junior Apparel,Junior Apparel Printed Tees,12.0,0.0,12.0,10,6,False,test
+2026-04-16,Junior Apparel,Junior Apparel Printed Tees,16.0,0.0,16.0,13,4,False,test
+2026-04-17,Junior Apparel,Junior Apparel Printed Tees,17.0,0.0,17.0,15,8,False,test
+2026-04-18,Junior Apparel,Junior Apparel Printed Tees,23.0,0.0,23.0,20,9,False,test
+2026-04-19,Junior Apparel,Junior Apparel Printed Tees,1.0,1.0,0.0,2,2,False,test
+2026-04-20,Junior Apparel,Junior Apparel Printed Tees,4.0,0.0,4.0,4,3,False,test
+2026-04-21,Junior Apparel,Junior Apparel Printed Tees,2.0,0.0,2.0,2,2,False,test
+2026-04-22,Junior Apparel,Junior Apparel Printed Tees,11.0,0.0,11.0,8,4,False,test
+2026-04-23,Junior Apparel,Junior Apparel Printed Tees,5.0,0.0,5.0,5,4,False,test
+2026-04-24,Junior Apparel,Junior Apparel Printed Tees,14.0,1.0,13.0,13,8,False,test
+2026-02-18,Junior Apparel,Junior Apparel Trousers,5.0,0.0,5.0,4,2,False,test
+2026-02-19,Junior Apparel,Junior Apparel Trousers,8.0,0.0,8.0,7,4,False,test
+2026-02-20,Junior Apparel,Junior Apparel Trousers,6.0,1.0,5.0,4,4,False,test
+2026-02-21,Junior Apparel,Junior Apparel Trousers,11.0,1.0,10.0,9,6,False,test
+2026-02-22,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-02-23,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-02-24,Junior Apparel,Junior Apparel Trousers,6.0,0.0,6.0,6,5,False,test
+2026-02-25,Junior Apparel,Junior Apparel Trousers,9.0,0.0,9.0,7,4,False,test
+2026-02-26,Junior Apparel,Junior Apparel Trousers,3.0,0.0,3.0,3,3,False,test
+2026-02-27,Junior Apparel,Junior Apparel Trousers,5.0,0.0,5.0,5,4,False,test
+2026-02-28,Junior Apparel,Junior Apparel Trousers,6.0,1.0,5.0,6,4,False,test
+2026-03-01,Junior Apparel,Junior Apparel Trousers,4.0,0.0,4.0,4,3,False,test
+2026-03-02,Junior Apparel,Junior Apparel Trousers,2.0,1.0,1.0,3,2,False,test
+2026-03-03,Junior Apparel,Junior Apparel Trousers,4.0,0.0,4.0,4,2,False,test
+2026-03-04,Junior Apparel,Junior Apparel Trousers,2.0,0.0,2.0,2,2,False,test
+2026-03-05,Junior Apparel,Junior Apparel Trousers,8.0,0.0,8.0,7,4,False,test
+2026-03-06,Junior Apparel,Junior Apparel Trousers,2.0,0.0,2.0,2,2,False,test
+2026-03-07,Junior Apparel,Junior Apparel Trousers,5.0,0.0,5.0,5,4,False,test
+2026-03-08,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-03-09,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-03-10,Junior Apparel,Junior Apparel Trousers,2.0,0.0,2.0,2,2,False,test
+2026-03-11,Junior Apparel,Junior Apparel Trousers,0.0,0.0,0.0,0,0,True,test
+2026-03-12,Junior Apparel,Junior Apparel Trousers,9.0,0.0,9.0,9,7,False,test
+2026-03-13,Junior Apparel,Junior Apparel Trousers,10.0,0.0,10.0,10,4,False,test
+2026-03-14,Junior Apparel,Junior Apparel Trousers,15.0,2.0,13.0,15,9,False,test
+2026-03-15,Junior Apparel,Junior Apparel Trousers,8.0,1.0,7.0,4,4,False,test
+2026-03-16,Junior Apparel,Junior Apparel Trousers,5.0,0.0,5.0,4,3,False,test
+2026-03-17,Junior Apparel,Junior Apparel Trousers,3.0,0.0,3.0,3,2,False,test
+2026-03-18,Junior Apparel,Junior Apparel Trousers,2.0,0.0,2.0,2,1,False,test
+2026-03-19,Junior Apparel,Junior Apparel Trousers,7.0,0.0,7.0,7,4,False,test
+2026-03-20,Junior Apparel,Junior Apparel Trousers,8.0,0.0,8.0,8,5,False,test
+2026-03-21,Junior Apparel,Junior Apparel Trousers,19.0,1.0,18.0,13,9,False,test
+2026-03-22,Junior Apparel,Junior Apparel Trousers,3.0,0.0,3.0,3,2,False,test
+2026-03-23,Junior Apparel,Junior Apparel Trousers,11.0,0.0,11.0,8,5,False,test
+2026-03-24,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-03-25,Junior Apparel,Junior Apparel Trousers,15.0,0.0,15.0,9,5,False,test
+2026-03-26,Junior Apparel,Junior Apparel Trousers,7.0,0.0,7.0,6,5,False,test
+2026-03-27,Junior Apparel,Junior Apparel Trousers,3.0,0.0,3.0,3,3,False,test
+2026-03-28,Junior Apparel,Junior Apparel Trousers,14.0,0.0,14.0,12,8,False,test
+2026-03-29,Junior Apparel,Junior Apparel Trousers,6.0,0.0,6.0,4,4,False,test
+2026-03-30,Junior Apparel,Junior Apparel Trousers,4.0,0.0,4.0,4,2,False,test
+2026-03-31,Junior Apparel,Junior Apparel Trousers,5.0,0.0,5.0,3,3,False,test
+2026-04-01,Junior Apparel,Junior Apparel Trousers,6.0,0.0,6.0,5,6,False,test
+2026-04-02,Junior Apparel,Junior Apparel Trousers,8.0,1.0,7.0,8,2,False,test
+2026-04-03,Junior Apparel,Junior Apparel Trousers,5.0,0.0,5.0,5,2,False,test
+2026-04-04,Junior Apparel,Junior Apparel Trousers,9.0,0.0,9.0,8,5,False,test
+2026-04-05,Junior Apparel,Junior Apparel Trousers,5.0,0.0,5.0,5,3,False,test
+2026-04-06,Junior Apparel,Junior Apparel Trousers,0.0,0.0,0.0,0,0,True,test
+2026-04-07,Junior Apparel,Junior Apparel Trousers,3.0,0.0,3.0,3,3,False,test
+2026-04-08,Junior Apparel,Junior Apparel Trousers,0.0,0.0,0.0,0,0,True,test
+2026-04-09,Junior Apparel,Junior Apparel Trousers,4.0,0.0,4.0,3,3,False,test
+2026-04-10,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-11,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-12,Junior Apparel,Junior Apparel Trousers,3.0,0.0,3.0,3,2,False,test
+2026-04-13,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-14,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-15,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-16,Junior Apparel,Junior Apparel Trousers,2.0,0.0,2.0,1,1,False,test
+2026-04-17,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-18,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-04-19,Junior Apparel,Junior Apparel Trousers,0.0,0.0,0.0,0,0,True,test
+2026-04-20,Junior Apparel,Junior Apparel Trousers,0.0,0.0,0.0,0,0,True,test
+2026-04-21,Junior Apparel,Junior Apparel Trousers,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Junior Apparel,Junior Apparel Trousers,1.0,1.0,0.0,2,2,False,test
+2026-04-23,Junior Apparel,Junior Apparel Trousers,1.0,0.0,1.0,1,1,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Boot Collection,5.0,0.0,5.0,4,5,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Boot Collection,16.0,3.0,13.0,13,14,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Boot Collection,23.0,0.0,23.0,13,18,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Boot Collection,9.0,1.0,8.0,8,9,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Boot Collection,4.0,1.0,3.0,4,4,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Boot Collection,14.0,0.0,14.0,10,12,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Boot Collection,22.0,0.0,22.0,13,14,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Boot Collection,8.0,1.0,7.0,9,8,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Boot Collection,23.0,3.0,20.0,16,14,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Boot Collection,18.0,3.0,15.0,12,15,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Boot Collection,5.0,0.0,5.0,5,4,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Boot Collection,4.0,0.0,4.0,4,4,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Boot Collection,5.0,0.0,5.0,4,5,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Boot Collection,5.0,0.0,5.0,4,4,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Boot Collection,11.0,0.0,11.0,7,10,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Boot Collection,16.0,0.0,16.0,12,10,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Boot Collection,11.0,3.0,8.0,9,12,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Boot Collection,4.0,0.0,4.0,3,3,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Boot Collection,5.0,1.0,4.0,4,5,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Boot Collection,4.0,1.0,3.0,5,5,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Boot Collection,14.0,0.0,14.0,9,11,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Boot Collection,11.0,0.0,11.0,7,8,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Boot Collection,5.0,0.0,5.0,5,5,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Boot Collection,6.0,0.0,6.0,5,6,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Boot Collection,8.0,0.0,8.0,7,8,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Boot Collection,7.0,0.0,7.0,6,6,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Boot Collection,3.0,1.0,2.0,3,3,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Boot Collection,12.0,0.0,12.0,8,10,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Boot Collection,23.0,3.0,20.0,11,18,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Boot Collection,16.0,1.0,15.0,10,12,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Boot Collection,5.0,1.0,4.0,5,5,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Boot Collection,6.0,0.0,6.0,6,6,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Boot Collection,4.0,0.0,4.0,4,4,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Boot Collection,18.0,0.0,18.0,10,13,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Boot Collection,8.0,0.0,8.0,6,7,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Boot Collection,15.0,1.0,14.0,9,12,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Boot Collection,3.0,0.0,3.0,2,3,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Boot Collection,3.0,0.0,3.0,3,2,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Boot Collection,4.0,1.0,3.0,4,4,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Boot Collection,4.0,0.0,4.0,3,3,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Boot Collection,9.0,1.0,8.0,7,8,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Boot Collection,12.0,1.0,11.0,8,9,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Boot Collection,25.0,0.0,25.0,10,15,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Boot Collection,7.0,0.0,7.0,5,5,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Boot Collection,6.0,1.0,5.0,4,4,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Boot Collection,3.0,0.0,3.0,3,3,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Boot Collection,7.0,1.0,6.0,5,7,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Boot Collection,6.0,0.0,6.0,5,5,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Boot Collection,10.0,0.0,10.0,8,7,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Boot Collection,4.0,0.0,4.0,4,3,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Boot Collection,3.0,1.0,2.0,4,3,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Boot Collection,3.0,0.0,3.0,3,3,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Boot Collection,6.0,0.0,6.0,6,5,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Boot Collection,6.0,0.0,6.0,3,6,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Boot Collection,12.0,0.0,12.0,7,12,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Boot Collection,4.0,0.0,4.0,3,4,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Boot Collection,3.0,0.0,3.0,3,3,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Boot Collection,4.0,0.0,4.0,3,4,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Boot Collection,2.0,0.0,2.0,2,2,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Boot Collection,1.0,0.0,1.0,1,1,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Boot Collection,10.0,0.0,10.0,5,10,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,1.0,0.0,2,1,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Canvas Styles,6.0,0.0,6.0,5,5,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,1.0,2.0,4,4,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-01,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,0.0,3.0,3,3,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-04,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-05,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-06,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,3,4,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Canvas Styles,5.0,0.0,5.0,3,5,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,2,4,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-11,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,3,4,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-13,Scholar Footwear,Scholar Footwear Canvas Styles,6.0,0.0,6.0,4,5,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,3,4,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-16,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-03-17,Scholar Footwear,Scholar Footwear Canvas Styles,5.0,0.0,5.0,3,5,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Canvas Styles,6.0,0.0,6.0,4,5,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,0.0,3.0,2,3,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,0.0,3.0,2,3,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,4,4,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,4,3,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,1.0,2.0,3,3,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,2,3,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,3,2,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,0.0,3.0,3,3,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-04-02,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,1.0,0.0,2,1,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,3,4,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Canvas Styles,5.0,0.0,5.0,4,5,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-04-09,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,0.0,3.0,3,3,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,0.0,3.0,3,3,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Canvas Styles,3.0,0.0,3.0,3,3,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,4,4,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Canvas Styles,4.0,0.0,4.0,4,4,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Canvas Styles,0.0,0.0,0.0,0,0,True,test
+2026-04-20,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,1.0,1.0,3,3,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Canvas Styles,1.0,0.0,1.0,1,1,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Canvas Styles,2.0,0.0,2.0,2,2,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Court Casual,24.0,3.0,21.0,22,21,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Court Casual,33.0,0.0,33.0,23,20,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Court Casual,52.0,1.0,51.0,41,29,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Court Casual,31.0,2.0,29.0,24,20,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Court Casual,6.0,0.0,6.0,6,4,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Court Casual,9.0,2.0,7.0,11,11,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Court Casual,31.0,3.0,28.0,26,23,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Court Casual,33.0,1.0,32.0,23,19,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Court Casual,36.0,0.0,36.0,27,22,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Court Casual,47.0,5.0,42.0,33,27,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Court Casual,35.0,5.0,30.0,32,20,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Court Casual,15.0,1.0,14.0,15,14,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Court Casual,20.0,2.0,18.0,17,13,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Court Casual,24.0,2.0,22.0,21,16,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Court Casual,30.0,1.0,29.0,26,20,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Court Casual,31.0,3.0,28.0,27,18,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Court Casual,61.0,1.0,60.0,40,33,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Court Casual,39.0,0.0,39.0,26,23,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Court Casual,27.0,2.0,25.0,23,21,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Court Casual,28.0,1.0,27.0,22,20,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Court Casual,35.0,3.0,32.0,26,21,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Court Casual,21.0,2.0,19.0,20,16,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Court Casual,49.0,0.0,49.0,37,24,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Court Casual,56.0,3.0,53.0,38,29,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Court Casual,30.0,6.0,24.0,24,18,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Court Casual,19.0,2.0,17.0,18,17,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Court Casual,22.0,0.0,22.0,19,18,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Court Casual,9.0,0.0,9.0,9,8,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Court Casual,29.0,1.0,28.0,20,17,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Court Casual,35.0,1.0,34.0,25,25,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Court Casual,38.0,3.0,35.0,27,27,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Court Casual,21.0,1.0,20.0,15,16,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Court Casual,12.0,1.0,11.0,12,11,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Court Casual,20.0,2.0,18.0,19,16,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Court Casual,30.0,2.0,28.0,22,18,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Court Casual,15.0,0.0,15.0,14,11,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Court Casual,41.0,4.0,37.0,30,25,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Court Casual,41.0,2.0,39.0,27,26,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Court Casual,20.0,2.0,18.0,18,16,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Court Casual,13.0,0.0,13.0,13,10,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Court Casual,21.0,1.0,20.0,18,14,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Court Casual,28.0,1.0,27.0,24,18,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Court Casual,21.0,0.0,21.0,17,14,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Court Casual,46.0,5.0,41.0,31,23,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Court Casual,54.0,3.0,51.0,33,27,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Court Casual,16.0,5.0,11.0,17,14,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Court Casual,11.0,2.0,9.0,9,9,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Court Casual,17.0,3.0,14.0,17,15,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Court Casual,21.0,0.0,21.0,18,15,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Court Casual,21.0,3.0,18.0,20,13,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Court Casual,31.0,2.0,29.0,25,18,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Court Casual,35.0,3.0,32.0,25,22,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Court Casual,17.0,1.0,16.0,12,12,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Court Casual,15.0,2.0,13.0,14,14,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Court Casual,12.0,1.0,11.0,13,11,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Court Casual,18.0,1.0,17.0,11,14,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Court Casual,16.0,2.0,14.0,14,12,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Court Casual,31.0,4.0,27.0,20,20,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Court Casual,39.0,4.0,35.0,25,29,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Court Casual,21.0,2.0,19.0,19,16,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Court Casual,14.0,0.0,14.0,12,11,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Court Casual,16.0,0.0,16.0,10,11,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Court Casual,5.0,0.0,5.0,4,5,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Court Casual,10.0,0.0,10.0,9,8,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Court Casual,16.0,1.0,15.0,15,15,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Flight Classic,24.0,3.0,21.0,15,20,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Flight Classic,60.0,1.0,59.0,27,27,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Flight Classic,81.0,1.0,80.0,28,32,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Flight Classic,33.0,4.0,29.0,21,22,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Flight Classic,11.0,3.0,8.0,7,6,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Flight Classic,26.0,0.0,26.0,14,13,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Flight Classic,42.0,1.0,41.0,21,19,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Flight Classic,52.0,6.0,46.0,23,26,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Flight Classic,83.0,5.0,78.0,26,31,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Flight Classic,107.0,1.0,106.0,29,32,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Flight Classic,59.0,2.0,57.0,27,30,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Flight Classic,24.0,3.0,21.0,15,18,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Flight Classic,39.0,2.0,37.0,21,23,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Flight Classic,38.0,1.0,37.0,17,24,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Flight Classic,45.0,2.0,43.0,24,24,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Flight Classic,70.0,1.0,69.0,29,32,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Flight Classic,93.0,3.0,90.0,31,34,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Flight Classic,55.0,1.0,54.0,24,26,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Flight Classic,39.0,1.0,38.0,17,22,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Flight Classic,30.0,1.0,29.0,19,18,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Flight Classic,44.0,3.0,41.0,26,29,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Flight Classic,32.0,1.0,31.0,18,22,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Flight Classic,77.0,5.0,72.0,26,29,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Flight Classic,119.0,4.0,115.0,31,35,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Flight Classic,32.0,3.0,29.0,23,22,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Flight Classic,28.0,4.0,24.0,13,15,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Flight Classic,26.0,1.0,25.0,13,19,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Flight Classic,30.0,4.0,26.0,14,17,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Flight Classic,38.0,3.0,35.0,17,22,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Flight Classic,53.0,2.0,51.0,19,28,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Flight Classic,88.0,2.0,86.0,25,31,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Flight Classic,39.0,5.0,34.0,21,25,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Flight Classic,19.0,3.0,16.0,11,13,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Flight Classic,24.0,5.0,19.0,12,15,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Flight Classic,34.0,3.0,31.0,12,20,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Flight Classic,29.0,2.0,27.0,13,20,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Flight Classic,42.0,0.0,42.0,14,25,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Flight Classic,73.0,1.0,72.0,19,32,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Flight Classic,27.0,2.0,25.0,15,20,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Flight Classic,22.0,2.0,20.0,14,15,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Flight Classic,30.0,3.0,27.0,17,22,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Flight Classic,44.0,1.0,43.0,19,24,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Flight Classic,59.0,1.0,58.0,16,28,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Flight Classic,99.0,4.0,95.0,18,33,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Flight Classic,163.0,4.0,159.0,30,38,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Flight Classic,45.0,2.0,43.0,12,20,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Flight Classic,23.0,1.0,22.0,17,17,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Flight Classic,29.0,2.0,27.0,12,19,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Flight Classic,28.0,3.0,25.0,16,18,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Flight Classic,31.0,0.0,31.0,16,25,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Flight Classic,39.0,5.0,34.0,16,24,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Flight Classic,61.0,0.0,61.0,22,30,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Flight Classic,30.0,0.0,30.0,15,20,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Flight Classic,14.0,0.0,14.0,9,9,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Flight Classic,29.0,1.0,28.0,16,20,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Flight Classic,27.0,0.0,27.0,11,19,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Flight Classic,31.0,1.0,30.0,13,21,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Flight Classic,39.0,0.0,39.0,14,23,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Flight Classic,61.0,0.0,61.0,19,30,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Flight Classic,29.0,1.0,28.0,15,20,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Flight Classic,15.0,2.0,13.0,11,13,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Flight Classic,24.0,1.0,23.0,11,16,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Flight Classic,29.0,2.0,27.0,17,21,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Flight Classic,31.0,1.0,30.0,11,19,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Flight Classic,37.0,3.0,34.0,14,22,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,3,3,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Hardcourt,3.0,1.0,2.0,3,4,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,1,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Hardcourt,9.0,1.0,8.0,5,10,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,3,3,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,2,3,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Hardcourt,9.0,1.0,8.0,5,8,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Hardcourt,3.0,2.0,1.0,3,4,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,3,3,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Hardcourt,5.0,0.0,5.0,4,5,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Hardcourt,1.0,1.0,0.0,1,1,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-09,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,3,3,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-11,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Hardcourt,8.0,1.0,7.0,4,8,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Hardcourt,9.0,0.0,9.0,5,6,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-17,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-19,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-20,Scholar Footwear,Scholar Footwear Hardcourt,3.0,1.0,2.0,4,4,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,1,1,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Hardcourt,4.0,0.0,4.0,3,4,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-24,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-25,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-27,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Hardcourt,1.0,1.0,0.0,2,2,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-03-31,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-04-03,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-04-06,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-04-07,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,1,2,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Hardcourt,1.0,1.0,0.0,2,1,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,3,3,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-04-14,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-04-16,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Hardcourt,4.0,1.0,3.0,5,4,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-04-20,Scholar Footwear,Scholar Footwear Hardcourt,2.0,0.0,2.0,2,2,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Hardcourt,1.0,0.0,1.0,1,1,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Hardcourt,0.0,0.0,0.0,0,0,True,test
+2026-04-23,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,3,3,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Hardcourt,3.0,0.0,3.0,2,3,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Modern Legend,22.0,2.0,20.0,23,14,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Modern Legend,32.0,2.0,30.0,27,21,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Modern Legend,66.0,5.0,61.0,45,34,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Modern Legend,36.0,5.0,31.0,34,22,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Modern Legend,11.0,1.0,10.0,9,8,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Modern Legend,32.0,1.0,31.0,29,21,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Modern Legend,41.0,1.0,40.0,30,22,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Modern Legend,31.0,0.0,31.0,26,19,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Modern Legend,59.0,4.0,55.0,36,29,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Modern Legend,97.0,4.0,93.0,52,36,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Modern Legend,46.0,0.0,46.0,39,27,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Modern Legend,35.0,4.0,31.0,32,23,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Modern Legend,40.0,2.0,38.0,35,21,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Modern Legend,45.0,2.0,43.0,36,29,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Modern Legend,56.0,5.0,51.0,43,30,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Modern Legend,59.0,4.0,55.0,42,28,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Modern Legend,79.0,5.0,74.0,52,34,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Modern Legend,52.0,1.0,51.0,39,28,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Modern Legend,44.0,3.0,41.0,35,27,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Modern Legend,45.0,2.0,43.0,35,25,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Modern Legend,30.0,1.0,29.0,26,21,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Modern Legend,44.0,2.0,42.0,33,29,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Modern Legend,57.0,1.0,56.0,44,27,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Modern Legend,87.0,4.0,83.0,59,34,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Modern Legend,43.0,8.0,35.0,37,28,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Modern Legend,26.0,3.0,23.0,23,18,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Modern Legend,28.0,1.0,27.0,26,21,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Modern Legend,27.0,3.0,24.0,26,19,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Modern Legend,36.0,4.0,32.0,34,24,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Modern Legend,44.0,3.0,41.0,36,29,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Modern Legend,67.0,5.0,62.0,49,33,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Modern Legend,30.0,4.0,26.0,29,17,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Modern Legend,14.0,4.0,10.0,16,12,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Modern Legend,24.0,2.0,22.0,22,19,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Modern Legend,26.0,1.0,25.0,26,22,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Modern Legend,28.0,1.0,27.0,23,19,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Modern Legend,31.0,1.0,30.0,27,24,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Modern Legend,57.0,3.0,54.0,47,28,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Modern Legend,25.0,4.0,21.0,27,20,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Modern Legend,16.0,3.0,13.0,17,13,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Modern Legend,18.0,0.0,18.0,18,16,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Modern Legend,26.0,2.0,24.0,20,19,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Modern Legend,21.0,0.0,21.0,20,19,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Modern Legend,47.0,2.0,45.0,31,30,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Modern Legend,59.0,3.0,56.0,39,30,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Modern Legend,20.0,2.0,18.0,21,14,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Modern Legend,21.0,4.0,17.0,18,16,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Modern Legend,20.0,3.0,17.0,20,14,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Modern Legend,19.0,4.0,15.0,19,18,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Modern Legend,21.0,0.0,21.0,19,16,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Modern Legend,27.0,3.0,24.0,26,21,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Modern Legend,55.0,1.0,54.0,38,27,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Modern Legend,36.0,1.0,35.0,25,25,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Modern Legend,13.0,1.0,12.0,12,14,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Modern Legend,11.0,1.0,10.0,11,8,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Modern Legend,26.0,2.0,24.0,22,18,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Modern Legend,19.0,3.0,16.0,20,15,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Modern Legend,31.0,0.0,31.0,26,18,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Modern Legend,38.0,3.0,35.0,34,25,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Modern Legend,25.0,1.0,24.0,25,16,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Modern Legend,15.0,5.0,10.0,18,12,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Modern Legend,7.0,2.0,5.0,9,8,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Modern Legend,17.0,1.0,16.0,17,12,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Modern Legend,18.0,3.0,15.0,17,14,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Modern Legend,18.0,1.0,17.0,18,15,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Retro Legend,39.0,0.0,39.0,19,20,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Retro Legend,38.0,0.0,38.0,18,22,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Retro Legend,86.0,5.0,81.0,33,33,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Retro Legend,33.0,3.0,30.0,19,22,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Retro Legend,18.0,1.0,17.0,15,12,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Retro Legend,49.0,3.0,46.0,24,23,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Retro Legend,48.0,2.0,46.0,22,23,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Retro Legend,36.0,5.0,31.0,18,21,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Retro Legend,41.0,1.0,40.0,20,24,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Retro Legend,228.0,4.0,224.0,39,40,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Retro Legend,46.0,2.0,44.0,27,27,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Retro Legend,34.0,2.0,32.0,22,23,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Retro Legend,23.0,2.0,21.0,19,17,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Retro Legend,37.0,1.0,36.0,23,23,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Retro Legend,27.0,2.0,25.0,16,20,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Retro Legend,30.0,0.0,30.0,21,22,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Retro Legend,39.0,3.0,36.0,28,25,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Retro Legend,25.0,1.0,24.0,19,16,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Retro Legend,23.0,1.0,22.0,20,16,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Retro Legend,19.0,1.0,18.0,18,17,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Retro Legend,12.0,0.0,12.0,10,11,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Retro Legend,25.0,3.0,22.0,21,20,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Retro Legend,28.0,1.0,27.0,20,17,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Retro Legend,34.0,2.0,32.0,32,21,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Retro Legend,17.0,1.0,16.0,14,11,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Retro Legend,8.0,0.0,8.0,6,8,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Retro Legend,10.0,0.0,10.0,10,8,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Retro Legend,13.0,1.0,12.0,12,11,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Retro Legend,21.0,0.0,21.0,17,17,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Retro Legend,14.0,0.0,14.0,12,11,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Retro Legend,18.0,1.0,17.0,13,15,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Retro Legend,7.0,0.0,7.0,7,6,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Retro Legend,9.0,1.0,8.0,9,8,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Retro Legend,7.0,0.0,7.0,7,5,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Retro Legend,6.0,1.0,5.0,6,6,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Retro Legend,16.0,1.0,15.0,14,13,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Retro Legend,17.0,0.0,17.0,17,15,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Retro Legend,10.0,0.0,10.0,8,8,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Retro Legend,6.0,2.0,4.0,7,7,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Retro Legend,6.0,1.0,5.0,7,6,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Retro Legend,4.0,0.0,4.0,4,4,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Retro Legend,9.0,0.0,9.0,8,7,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Retro Legend,11.0,0.0,11.0,8,9,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Retro Legend,13.0,1.0,12.0,11,14,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Retro Legend,5.0,1.0,4.0,5,6,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Retro Legend,5.0,0.0,5.0,5,4,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Retro Legend,7.0,0.0,7.0,5,7,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Retro Legend,6.0,0.0,6.0,5,5,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Retro Legend,6.0,0.0,6.0,4,6,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Retro Legend,10.0,0.0,10.0,7,8,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Retro Legend,4.0,0.0,4.0,4,4,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Retro Legend,1.0,2.0,-1.0,3,3,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Retro Legend,2.0,0.0,2.0,2,2,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Retro Legend,3.0,0.0,3.0,3,3,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Retro Legend,5.0,0.0,5.0,5,4,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Retro Legend,4.0,0.0,4.0,3,4,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Retro Legend,4.0,0.0,4.0,4,4,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Retro Legend,3.0,0.0,3.0,2,2,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Retro Legend,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Scholar Footwear,Scholar Footwear Retro Legend,3.0,0.0,3.0,3,3,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Retro Legend,4.0,0.0,4.0,4,4,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Retro Legend,8.0,1.0,7.0,6,7,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Sandals,2.0,0.0,2.0,2,2,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,4,4,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Sandals,17.0,0.0,17.0,8,15,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Sandals,3.0,0.0,3.0,3,3,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Sandals,3.0,0.0,3.0,3,2,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Sandals,8.0,0.0,8.0,5,5,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,4,5,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Sandals,2.0,0.0,2.0,2,2,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,4,4,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Sandals,8.0,0.0,8.0,5,6,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Sandals,11.0,0.0,11.0,8,8,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,5,4,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Sandals,5.0,1.0,4.0,5,5,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,3,5,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Sandals,7.0,0.0,7.0,5,7,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Sandals,10.0,0.0,10.0,7,8,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Sandals,13.0,1.0,12.0,9,11,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Sandals,9.0,0.0,9.0,6,7,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Sandals,5.0,1.0,4.0,6,6,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Sandals,16.0,0.0,16.0,8,13,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Sandals,3.0,0.0,3.0,3,2,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Sandals,9.0,0.0,9.0,6,7,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Sandals,11.0,1.0,10.0,7,6,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Sandals,11.0,0.0,11.0,8,10,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,3,3,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Sandals,2.0,1.0,1.0,3,2,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,5,5,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,6,5,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,4,4,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,4,6,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,3,5,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Sandals,3.0,0.0,3.0,3,3,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,4,5,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,5,5,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Sandals,6.0,1.0,5.0,6,5,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,5,5,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Sandals,7.0,0.0,7.0,4,7,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Sandals,11.0,1.0,10.0,8,8,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Sandals,7.0,0.0,7.0,6,7,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,4,5,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Sandals,3.0,1.0,2.0,4,4,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,4,4,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Sandals,3.0,0.0,3.0,2,3,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Sandals,10.0,0.0,10.0,7,9,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,5,5,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Sandals,2.0,0.0,2.0,2,2,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Sandals,7.0,0.0,7.0,5,5,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Sandals,5.0,0.0,5.0,3,4,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,2,6,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Sandals,8.0,1.0,7.0,5,7,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Sandals,7.0,0.0,7.0,5,7,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Sandals,15.0,0.0,15.0,7,11,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Sandals,3.0,0.0,3.0,3,3,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Sandals,2.0,0.0,2.0,2,2,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,3,3,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,4,3,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Sandals,7.0,0.0,7.0,4,6,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,4,5,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Sandals,9.0,0.0,9.0,6,7,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,2,3,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Sandals,2.0,1.0,1.0,3,2,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Sandals,6.0,1.0,5.0,6,5,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,4,5,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Sandals,4.0,0.0,4.0,2,4,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Sandals,6.0,0.0,6.0,6,5,False,test
+2026-02-19,Scholar Footwear,Scholar Footwear Trailblazer,57.0,2.0,55.0,53,27,False,test
+2026-02-20,Scholar Footwear,Scholar Footwear Trailblazer,78.0,0.0,78.0,58,33,False,test
+2026-02-21,Scholar Footwear,Scholar Footwear Trailblazer,104.0,5.0,99.0,77,33,False,test
+2026-02-22,Scholar Footwear,Scholar Footwear Trailblazer,58.0,4.0,54.0,51,29,False,test
+2026-02-23,Scholar Footwear,Scholar Footwear Trailblazer,23.0,1.0,22.0,24,12,False,test
+2026-02-24,Scholar Footwear,Scholar Footwear Trailblazer,50.0,0.0,50.0,44,26,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Trailblazer,83.0,9.0,74.0,68,35,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Trailblazer,96.0,2.0,94.0,74,32,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Trailblazer,122.0,4.0,118.0,86,38,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Trailblazer,131.0,7.0,124.0,87,36,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Trailblazer,84.0,4.0,80.0,66,32,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Trailblazer,53.0,1.0,52.0,45,29,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Trailblazer,60.0,1.0,59.0,45,26,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Trailblazer,81.0,5.0,76.0,65,34,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Trailblazer,97.0,4.0,93.0,75,34,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Trailblazer,119.0,4.0,115.0,76,33,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Trailblazer,122.0,6.0,116.0,76,40,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Trailblazer,85.0,5.0,80.0,66,36,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Trailblazer,76.0,3.0,73.0,67,32,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Trailblazer,71.0,10.0,61.0,64,31,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Trailblazer,90.0,8.0,82.0,69,30,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Trailblazer,73.0,4.0,69.0,53,35,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Trailblazer,128.0,7.0,121.0,87,36,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Trailblazer,146.0,5.0,141.0,79,38,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Trailblazer,81.0,6.0,75.0,53,33,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Trailblazer,57.0,1.0,56.0,39,26,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Trailblazer,63.0,2.0,61.0,51,30,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Trailblazer,63.0,7.0,56.0,43,28,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Trailblazer,55.0,4.0,51.0,43,31,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Trailblazer,87.0,6.0,81.0,62,34,False,test
+2026-03-21,Scholar Footwear,Scholar Footwear Trailblazer,138.0,7.0,131.0,82,38,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Trailblazer,72.0,5.0,67.0,54,31,False,test
+2026-03-23,Scholar Footwear,Scholar Footwear Trailblazer,49.0,5.0,44.0,38,30,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Trailblazer,41.0,7.0,34.0,40,24,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Trailblazer,56.0,3.0,53.0,43,30,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Trailblazer,51.0,5.0,46.0,44,26,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Trailblazer,71.0,3.0,68.0,50,34,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Trailblazer,104.0,5.0,99.0,69,36,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Trailblazer,51.0,1.0,50.0,43,28,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Trailblazer,42.0,6.0,36.0,35,28,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Trailblazer,47.0,4.0,43.0,37,27,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Trailblazer,46.0,2.0,44.0,39,27,False,test
+2026-04-02,Scholar Footwear,Scholar Footwear Trailblazer,62.0,2.0,60.0,43,28,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Trailblazer,98.0,6.0,92.0,68,35,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Trailblazer,132.0,3.0,129.0,84,35,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Trailblazer,45.0,4.0,41.0,41,22,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Trailblazer,44.0,4.0,40.0,37,25,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Trailblazer,50.0,4.0,46.0,40,31,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Trailblazer,37.0,6.0,31.0,34,22,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Trailblazer,43.0,4.0,39.0,33,29,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Trailblazer,53.0,4.0,49.0,39,28,False,test
+2026-04-11,Scholar Footwear,Scholar Footwear Trailblazer,85.0,5.0,80.0,66,31,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Trailblazer,48.0,5.0,43.0,38,29,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Trailblazer,31.0,2.0,29.0,30,21,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Trailblazer,26.0,4.0,22.0,24,22,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Trailblazer,27.0,2.0,25.0,22,19,False,test
+2026-04-16,Scholar Footwear,Scholar Footwear Trailblazer,45.0,1.0,44.0,34,25,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Trailblazer,57.0,2.0,55.0,41,25,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Trailblazer,76.0,2.0,74.0,54,29,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Trailblazer,41.0,2.0,39.0,35,28,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Trailblazer,36.0,4.0,32.0,34,23,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Trailblazer,26.0,0.0,26.0,22,18,False,test
+2026-04-22,Scholar Footwear,Scholar Footwear Trailblazer,27.0,1.0,26.0,22,20,False,test
+2026-04-23,Scholar Footwear,Scholar Footwear Trailblazer,44.0,3.0,41.0,37,27,False,test
+2026-04-24,Scholar Footwear,Scholar Footwear Trailblazer,41.0,2.0,39.0,30,28,False,test
+2026-02-25,Scholar Footwear,Scholar Footwear Trainer,4.0,0.0,4.0,3,4,False,test
+2026-02-26,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,3,3,False,test
+2026-02-27,Scholar Footwear,Scholar Footwear Trainer,5.0,0.0,5.0,5,5,False,test
+2026-02-28,Scholar Footwear,Scholar Footwear Trainer,5.0,0.0,5.0,5,5,False,test
+2026-03-01,Scholar Footwear,Scholar Footwear Trainer,4.0,0.0,4.0,3,4,False,test
+2026-03-02,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-03-03,Scholar Footwear,Scholar Footwear Trainer,3.0,1.0,2.0,4,4,False,test
+2026-03-04,Scholar Footwear,Scholar Footwear Trainer,3.0,2.0,1.0,4,4,False,test
+2026-03-05,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-03-06,Scholar Footwear,Scholar Footwear Trainer,6.0,0.0,6.0,4,5,False,test
+2026-03-07,Scholar Footwear,Scholar Footwear Trainer,5.0,1.0,4.0,5,4,False,test
+2026-03-08,Scholar Footwear,Scholar Footwear Trainer,6.0,0.0,6.0,5,6,False,test
+2026-03-09,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-03-10,Scholar Footwear,Scholar Footwear Trainer,3.0,1.0,2.0,3,4,False,test
+2026-03-11,Scholar Footwear,Scholar Footwear Trainer,0.0,1.0,-1.0,1,1,False,test
+2026-03-12,Scholar Footwear,Scholar Footwear Trainer,3.0,1.0,2.0,4,3,False,test
+2026-03-13,Scholar Footwear,Scholar Footwear Trainer,6.0,0.0,6.0,5,5,False,test
+2026-03-14,Scholar Footwear,Scholar Footwear Trainer,9.0,1.0,8.0,8,7,False,test
+2026-03-15,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-03-16,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-03-17,Scholar Footwear,Scholar Footwear Trainer,4.0,0.0,4.0,4,4,False,test
+2026-03-18,Scholar Footwear,Scholar Footwear Trainer,4.0,0.0,4.0,3,4,False,test
+2026-03-19,Scholar Footwear,Scholar Footwear Trainer,4.0,1.0,3.0,5,4,False,test
+2026-03-20,Scholar Footwear,Scholar Footwear Trainer,0.0,0.0,0.0,0,0,True,test
+2026-03-21,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,3,3,False,test
+2026-03-22,Scholar Footwear,Scholar Footwear Trainer,0.0,0.0,0.0,0,0,True,test
+2026-03-23,Scholar Footwear,Scholar Footwear Trainer,1.0,1.0,0.0,1,1,False,test
+2026-03-24,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-03-25,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,3,3,False,test
+2026-03-26,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,3,3,False,test
+2026-03-27,Scholar Footwear,Scholar Footwear Trainer,4.0,0.0,4.0,4,4,False,test
+2026-03-28,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,3,3,False,test
+2026-03-29,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-03-30,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-03-31,Scholar Footwear,Scholar Footwear Trainer,5.0,0.0,5.0,4,4,False,test
+2026-04-01,Scholar Footwear,Scholar Footwear Trainer,0.0,0.0,0.0,0,0,True,test
+2026-04-02,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-04-03,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,3,3,False,test
+2026-04-04,Scholar Footwear,Scholar Footwear Trainer,4.0,0.0,4.0,4,3,False,test
+2026-04-05,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-04-06,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-04-07,Scholar Footwear,Scholar Footwear Trainer,1.0,1.0,0.0,1,1,False,test
+2026-04-08,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,2,3,False,test
+2026-04-09,Scholar Footwear,Scholar Footwear Trainer,3.0,0.0,3.0,3,3,False,test
+2026-04-10,Scholar Footwear,Scholar Footwear Trainer,0.0,0.0,0.0,0,0,True,test
+2026-04-11,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-04-12,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-04-13,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-04-14,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,1,2,False,test
+2026-04-15,Scholar Footwear,Scholar Footwear Trainer,0.0,0.0,0.0,0,0,True,test
+2026-04-16,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-04-17,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-04-18,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-04-19,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test
+2026-04-20,Scholar Footwear,Scholar Footwear Trainer,2.0,0.0,2.0,2,2,False,test
+2026-04-21,Scholar Footwear,Scholar Footwear Trainer,0.0,0.0,0.0,0,0,True,test
+2026-04-22,Scholar Footwear,Scholar Footwear Trainer,0.0,0.0,0.0,0,0,True,test
+2026-04-23,Scholar Footwear,Scholar Footwear Trainer,1.0,0.0,1.0,1,1,False,test

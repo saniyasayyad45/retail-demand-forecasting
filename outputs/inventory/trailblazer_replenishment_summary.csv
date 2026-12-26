@@ -1,0 +1,4 @@
+coverage_days,total_combinations,eligible_combinations,replenishment_cases,sufficient_cases,unknown_inventory_cases,negative_stock_cases,suggested_units
+7,3815,3441,252,3189,354,20,252.0
+14,3815,3441,265,3176,354,20,283.0
+28,3815,3441,293,3148,354,20,414.0

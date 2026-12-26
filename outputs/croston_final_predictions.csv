@@ -1,0 +1,193 @@
+forecast_date,product_category,actual_demand,forecast_demand,alpha
+2026-02-20,Femme Footwear Retro Legend,9.0,12.759525936228943,0.3
+2026-02-21,Femme Footwear Retro Legend,12.0,11.640366666155026,0.3
+2026-02-22,Femme Footwear Retro Legend,3.0,11.747672850564083,0.3
+2026-02-23,Femme Footwear Retro Legend,3.0,9.133327617576219,0.3
+2026-02-24,Femme Footwear Retro Legend,0.0,7.2982215783942745,0.3
+2026-02-25,Femme Footwear Retro Legend,6.0,7.2982215783942745,0.3
+2026-02-26,Femme Footwear Retro Legend,7.0,5.317270649781575,0.3
+2026-02-27,Femme Footwear Retro Legend,11.0,5.734026349566167,0.3
+2026-02-28,Femme Footwear Retro Legend,13.0,7.1102544729750266,0.3
+2026-03-01,Femme Footwear Retro Legend,9.0,8.711395816414205,0.3
+2026-03-02,Femme Footwear Retro Legend,7.0,8.79212591077106,0.3
+2026-03-03,Femme Footwear Retro Legend,2.0,8.280447936795829,0.3
+2026-03-04,Femme Footwear Retro Legend,7.0,6.460932289312309,0.3
+2026-03-05,Femme Footwear Retro Legend,6.0,6.61872976131138,0.3
+2026-03-06,Femme Footwear Retro Legend,6.0,6.436285720914781,0.3
+2026-03-07,Femme Footwear Retro Legend,8.0,6.306975186400728,0.3
+2026-03-08,Femme Footwear Retro Legend,3.0,6.810588335550345,0.3
+2026-03-09,Femme Footwear Retro Legend,3.0,5.674194831338835,0.3
+2026-03-10,Femme Footwear Retro Legend,3.0,4.875274443879926,0.3
+2026-03-11,Femme Footwear Retro Legend,2.0,4.314332725677981,0.3
+2026-03-12,Femme Footwear Retro Legend,5.0,3.621451461689185,0.3
+2026-03-13,Femme Footwear Retro Legend,2.0,4.034424180380204,0.3
+2026-03-14,Femme Footwear Retro Legend,6.0,3.4247085866457683,0.3
+2026-03-15,Femme Footwear Retro Legend,0.0,4.196753855170333,0.3
+2026-03-16,Femme Footwear Retro Legend,0.0,4.196753855170333,0.3
+2026-03-17,Femme Footwear Retro Legend,1.0,4.196753855170333,0.3
+2026-03-18,Femme Footwear Retro Legend,3.0,2.0242472639580167,0.3
+2026-03-19,Femme Footwear Retro Legend,3.0,2.230342267301299,0.3
+2026-03-20,Femme Footwear Retro Legend,4.0,2.4087459368996855,0.3
+2026-03-21,Femme Footwear Retro Legend,7.0,2.804590585359747,0.3
+2026-03-22,Femme Footwear Retro Legend,1.0,3.904614181080927,0.3
+2026-03-23,Femme Footwear Retro Legend,1.0,3.1131119829442255,0.3
+2026-03-24,Femme Footwear Retro Legend,0.0,2.5210088363591288,0.3
+2026-03-25,Femme Footwear Retro Legend,1.0,2.5210088363591288,0.3
+2026-03-26,Femme Footwear Retro Legend,0.0,1.622418632910655,0.3
+2026-03-27,Femme Footwear Retro Legend,1.0,1.622418632910655,0.3
+2026-03-28,Femme Footwear Retro Legend,2.0,1.1864198596703608,0.3
+2026-03-29,Femme Footwear Retro Legend,2.0,1.3631273512459408,0.3
+2026-03-30,Femme Footwear Retro Legend,2.0,1.5139423052373762,0.3
+2026-03-31,Femme Footwear Retro Legend,2.0,1.6368078733627047,0.3
+2026-04-01,Femme Footwear Retro Legend,3.0,1.733165535250363,0.3
+2026-04-02,Femme Footwear Retro Legend,4.0,2.0813456266646515,0.3
+2026-04-03,Femme Footwear Retro Legend,3.0,2.6222821542543344,0.3
+2026-04-04,Femme Footwear Retro Legend,5.0,2.7307333043199846,0.3
+2026-04-05,Femme Footwear Retro Legend,3.0,3.39079010723662,0.3
+2026-04-06,Femme Footwear Retro Legend,2.0,3.2760742167263732,0.3
+2026-04-07,Femme Footwear Retro Legend,2.0,2.899052092612458,0.3
+2026-04-08,Femme Footwear Retro Legend,1.0,2.6322100495467793,0.3
+2026-04-09,Femme Footwear Retro Legend,1.0,2.146210596874436,0.3
+2026-04-10,Femme Footwear Retro Legend,3.0,1.804152370687151,0.3
+2026-04-11,Femme Footwear Retro Legend,1.0,2.1615863985756407,0.3
+2026-04-12,Femme Footwear Retro Legend,3.0,1.8140091758478782,0.3
+2026-04-13,Femme Footwear Retro Legend,0.0,2.169163621117467,0.3
+2026-04-14,Femme Footwear Retro Legend,0.0,2.169163621117467,0.3
+2026-04-15,Femme Footwear Retro Legend,0.0,2.169163621117467,0.3
+2026-04-16,Femme Footwear Retro Legend,0.0,2.169163621117467,0.3
+2026-04-17,Femme Footwear Retro Legend,0.0,2.169163621117467,0.3
+2026-04-18,Femme Footwear Retro Legend,0.0,2.169163621117467,0.3
+2026-04-19,Femme Footwear Retro Legend,2.0,2.169163621117467,0.3
+2026-04-20,Femme Footwear Retro Legend,0.0,0.7572154986888414,0.3
+2026-04-21,Femme Footwear Retro Legend,1.0,0.7572154986888414,0.3
+2026-04-22,Femme Footwear Retro Legend,1.0,0.6969514934703341,0.3
+2026-04-23,Femme Footwear Retro Legend,1.0,0.7403967998594952,0.3
+2026-04-24,Femme Footwear Retro Legend,2.0,0.7845261260315406,0.3
+2026-02-17,Junior Apparel Light Shells,0.0,0.5124157728407315,0.05
+2026-02-18,Junior Apparel Light Shells,0.0,0.5124157728407315,0.05
+2026-02-19,Junior Apparel Light Shells,1.0,0.5124157728407315,0.05
+2026-02-20,Junior Apparel Light Shells,0.0,0.48685693067107494,0.05
+2026-02-21,Junior Apparel Light Shells,1.0,0.48685693067107494,0.05
+2026-02-22,Junior Apparel Light Shells,0.0,0.48729458717913954,0.05
+2026-02-23,Junior Apparel Light Shells,0.0,0.48729458717913954,0.05
+2026-02-24,Junior Apparel Light Shells,0.0,0.48729458717913954,0.05
+2026-02-25,Junior Apparel Light Shells,2.0,0.48729458717913954,0.05
+2026-02-26,Junior Apparel Light Shells,1.0,0.488126936757044,0.05
+2026-02-27,Junior Apparel Light Shells,1.0,0.49680199299281685,0.05
+2026-02-28,Junior Apparel Light Shells,0.0,0.5056215335881411,0.05
+2026-03-01,Junior Apparel Light Shells,0.0,0.5056215335881411,0.05
+2026-03-02,Junior Apparel Light Shells,0.0,0.5056215335881411,0.05
+2026-03-03,Junior Apparel Light Shells,0.0,0.5056215335881411,0.05
+2026-03-04,Junior Apparel Light Shells,3.0,0.5056215335881411,0.05
+2026-03-05,Junior Apparel Light Shells,0.0,0.5135923976860105,0.05
+2026-03-06,Junior Apparel Light Shells,0.0,0.5135923976860105,0.05
+2026-03-07,Junior Apparel Light Shells,2.0,0.5135923976860105,0.05
+2026-03-08,Junior Apparel Light Shells,0.0,0.5213440340325745,0.05
+2026-03-09,Junior Apparel Light Shells,0.0,0.5213440340325745,0.05
+2026-03-10,Junior Apparel Light Shells,1.0,0.5213440340325745,0.05
+2026-03-11,Junior Apparel Light Shells,0.0,0.5118293136175124,0.05
+2026-03-12,Junior Apparel Light Shells,1.0,0.5118293136175124,0.05
+2026-03-13,Junior Apparel Light Shells,6.0,0.5114236162366046,0.05
+2026-03-14,Junior Apparel Light Shells,1.0,0.6087385410346488,0.05
+2026-03-15,Junior Apparel Light Shells,2.0,0.6159071089256514,0.05
+2026-03-16,Junior Apparel Light Shells,1.0,0.6420956264376002,0.05
+2026-03-17,Junior Apparel Light Shells,1.0,0.6490847751619861,0.05
+2026-03-18,Junior Apparel Light Shells,2.0,0.6561528174853579,0.05
+2026-03-19,Junior Apparel Light Shells,2.0,0.6840532943629075,0.05
+2026-03-20,Junior Apparel Light Shells,2.0,0.7121973988138389,0.05
+2026-03-21,Junior Apparel Light Shells,2.0,0.740550865082968,0.05
+2026-03-22,Junior Apparel Light Shells,2.0,0.7690783617161164,0.05
+2026-03-23,Junior Apparel Light Shells,4.0,0.7977436623037019,0.05
+2026-03-24,Junior Apparel Light Shells,0.0,0.8743634536451237,0.05
+2026-03-25,Junior Apparel Light Shells,0.0,0.8743634536451237,0.05
+2026-03-26,Junior Apparel Light Shells,3.0,0.8743634536451237,0.05
+2026-03-27,Junior Apparel Light Shells,0.0,0.8831894659769838,0.05
+2026-03-28,Junior Apparel Light Shells,3.0,0.8831894659769838,0.05
+2026-03-29,Junior Apparel Light Shells,0.0,0.9121686670004139,0.05
+2026-03-30,Junior Apparel Light Shells,0.0,0.9121686670004139,0.05
+2026-03-31,Junior Apparel Light Shells,0.0,0.9121686670004139,0.05
+2026-04-01,Junior Apparel Light Shells,1.0,0.9121686670004139,0.05
+2026-04-02,Junior Apparel Light Shells,3.0,0.8525685045188925,0.05
+2026-04-03,Junior Apparel Light Shells,1.0,0.9022560672313378,0.05
+2026-04-04,Junior Apparel Light Shells,0.0,0.9045801077327562,0.05
+2026-04-05,Junior Apparel Light Shells,2.0,0.9045801077327562,0.05
+2026-04-06,Junior Apparel Light Shells,0.0,0.9091287998033729,0.05
+2026-04-07,Junior Apparel Light Shells,0.0,0.9091287998033729,0.05
+2026-04-08,Junior Apparel Light Shells,1.0,0.9091287998033729,0.05
+2026-04-09,Junior Apparel Light Shells,0.0,0.8688231017753268,0.05
+2026-04-10,Junior Apparel Light Shells,0.0,0.8688231017753268,0.05
+2026-04-11,Junior Apparel Light Shells,0.0,0.8688231017753268,0.05
+2026-04-12,Junior Apparel Light Shells,0.0,0.8688231017753268,0.05
+2026-04-13,Junior Apparel Light Shells,0.0,0.8688231017753268,0.05
+2026-04-14,Junior Apparel Light Shells,0.0,0.8688231017753268,0.05
+2026-04-15,Junior Apparel Light Shells,1.0,0.8688231017753268,0.05
+2026-04-16,Junior Apparel Light Shells,0.0,0.7623190791232543,0.05
+2026-04-17,Junior Apparel Light Shells,1.0,0.7623190791232543,0.05
+2026-04-18,Junior Apparel Light Shells,3.0,0.7512340557227112,0.05
+2026-04-19,Junior Apparel Light Shells,1.0,0.800160552406218,0.05
+2026-04-20,Junior Apparel Light Shells,1.0,0.8046348347673379,0.05
+2026-04-21,Junior Apparel Light Shells,2.0,0.8091331417180635,0.05
+2026-04-22,Junior Apparel Light Shells,1.0,0.8373131498070794,0.05
+2026-02-13,Junior Apparel Miscellany,1.0,0.45111160036109976,0.05
+2026-02-14,Junior Apparel Miscellany,1.0,0.45929028997422006,0.05
+2026-02-15,Junior Apparel Miscellany,0.0,0.4676401910371711,0.05
+2026-02-16,Junior Apparel Miscellany,2.0,0.4676401910371711,0.05
+2026-02-17,Junior Apparel Miscellany,1.0,0.48440251917305177,0.05
+2026-02-18,Junior Apparel Miscellany,0.0,0.49280772031407033,0.05
+2026-02-19,Junior Apparel Miscellany,0.0,0.49280772031407033,0.05
+2026-02-20,Junior Apparel Miscellany,1.0,0.49280772031407033,0.05
+2026-02-21,Junior Apparel Miscellany,1.0,0.4849999851650845,0.05
+2026-02-22,Junior Apparel Miscellany,2.0,0.49369758200690445,0.05
+2026-02-23,Junior Apparel Miscellany,0.0,0.5200080027537025,0.05
+2026-02-24,Junior Apparel Miscellany,1.0,0.5200080027537025,0.05
+2026-02-25,Junior Apparel Miscellany,0.0,0.5192983558367554,0.05
+2026-02-26,Junior Apparel Miscellany,0.0,0.5192983558367554,0.05
+2026-02-27,Junior Apparel Miscellany,0.0,0.5192983558367554,0.05
+2026-02-28,Junior Apparel Miscellany,1.0,0.5192983558367554,0.05
+2026-03-01,Junior Apparel Miscellany,0.0,0.5005870701133365,0.05
+2026-03-02,Junior Apparel Miscellany,2.0,0.5005870701133365,0.05
+2026-03-03,Junior Apparel Miscellany,0.0,0.5182059290669775,0.05
+2026-03-04,Junior Apparel Miscellany,1.0,0.5182059290669775,0.05
+2026-03-05,Junior Apparel Miscellany,0.0,0.5175540432163254,0.05
+2026-03-06,Junior Apparel Miscellany,1.0,0.5175540432163254,0.05
+2026-03-07,Junior Apparel Miscellany,1.0,0.5169164490877981,0.05
+2026-03-08,Junior Apparel Miscellany,0.0,0.5259781946728881,0.05
+2026-03-09,Junior Apparel Miscellany,0.0,0.5259781946728881,0.05
+2026-03-10,Junior Apparel Miscellany,0.0,0.5259781946728881,0.05
+2026-03-11,Junior Apparel Miscellany,1.0,0.5259781946728881,0.05
+2026-03-12,Junior Apparel Miscellany,1.0,0.5057765500803248,0.05
+2026-03-13,Junior Apparel Miscellany,1.0,0.515116947714616,0.05
+2026-03-14,Junior Apparel Miscellany,1.0,0.5245749725944517,0.05
+2026-03-15,Junior Apparel Miscellany,3.0,0.5341401952174107,0.05
+2026-03-16,Junior Apparel Miscellany,0.0,0.5852796713846311,0.05
+2026-03-17,Junior Apparel Miscellany,0.0,0.5852796713846311,0.05
+2026-03-18,Junior Apparel Miscellany,0.0,0.5852796713846311,0.05
+2026-03-19,Junior Apparel Miscellany,2.0,0.5852796713846311,0.05
+2026-03-20,Junior Apparel Miscellany,2.0,0.5784309172746693,0.05
+2026-03-21,Junior Apparel Miscellany,0.0,0.6078526114130398,0.05
+2026-03-22,Junior Apparel Miscellany,0.0,0.6078526114130398,0.05
+2026-03-23,Junior Apparel Miscellany,0.0,0.6078526114130398,0.05
+2026-03-24,Junior Apparel Miscellany,0.0,0.6078526114130398,0.05
+2026-03-25,Junior Apparel Miscellany,0.0,0.6078526114130398,0.05
+2026-03-26,Junior Apparel Miscellany,1.0,0.6078526114130398,0.05
+2026-03-27,Junior Apparel Miscellany,0.0,0.556849620568062,0.05
+2026-03-28,Junior Apparel Miscellany,1.0,0.556849620568062,0.05
+2026-03-29,Junior Apparel Miscellany,2.0,0.5546335257204318,0.05
+2026-03-30,Junior Apparel Miscellany,1.0,0.58369148027941,0.05
+2026-03-31,Junior Apparel Miscellany,2.0,0.592318960489598,0.05
+2026-04-01,Junior Apparel Miscellany,0.0,0.6223712297717188,0.05
+2026-04-02,Junior Apparel Miscellany,0.0,0.6223712297717188,0.05
+2026-04-03,Junior Apparel Miscellany,2.0,0.6223712297717188,0.05
+2026-04-04,Junior Apparel Miscellany,3.0,0.625168893139549,0.05
+2026-04-05,Junior Apparel Miscellany,1.0,0.676656769570177,0.05
+2026-04-06,Junior Apparel Miscellany,1.0,0.6838713731156169,0.05
+2026-04-07,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-08,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-09,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-10,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-11,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-12,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-13,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-14,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-15,Junior Apparel Miscellany,0.0,0.691125859053556,0.05
+2026-04-16,Junior Apparel Miscellany,3.0,0.691125859053556,0.05

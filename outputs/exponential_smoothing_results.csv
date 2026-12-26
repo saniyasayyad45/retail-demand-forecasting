@@ -1,0 +1,4 @@
+product_category,model,MAE,RMSE,WAPE_pct
+Scholar Footwear Trailblazer,Simple Exponential Smoothing,24.870818442099576,28.87968297904789,36.45103041119442
+Scholar Footwear Retro Legend,Simple Exponential Smoothing,29.564015348313486,37.074693142772226,144.9216438642818
+Junior Apparel Light Shells,Simple Exponential Smoothing,0.8982032111887099,1.2212968420544053,94.16646568913895

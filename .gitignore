@@ -1,0 +1,25 @@
+# Environment variables and backups
+.env
+.env.*
+!.env.example
+.env.save
+.env~*
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Raw datasets (download separately from Mendeley)
+data/raw/
+
+# Editor settings
+.vscode/

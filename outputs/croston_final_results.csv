@@ -1,0 +1,4 @@
+product_category,model,alpha,MAE,RMSE,WAPE_pct,test_days
+Femme Footwear Retro Legend,Croston (Tuned),0.3,2.0649237090138683,2.748006145231371,65.74881461536695,64
+Junior Apparel Light Shells,Croston (Tuned),0.05,0.9209460888080784,1.2459551208584887,96.55079963310499,65
+Junior Apparel Miscellany,Croston (Tuned),0.05,0.7471731698569926,0.8887886620689801,106.98161295679667,63

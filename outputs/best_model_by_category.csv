@@ -1,0 +1,6 @@
+product_category,model,MAE,RMSE,WAPE_pct,models_tested
+Femme Footwear Retro Legend,Croston (Tuned),2.0649237090138683,2.748006145231371,65.74881461536695,1
+Junior Apparel Light Shells,Moving Average (7-day),0.865934065934066,1.2178680190291313,90.78341013824884,5
+Junior Apparel Miscellany,Croston (Tuned),0.7471731698569926,0.8887886620689801,106.98161295679667,1
+Scholar Footwear Retro Legend,Moving Average (7-day),11.859340659340658,27.321344896805,58.134022839905185,4
+Scholar Footwear Trailblazer,Seasonal Naive (7-day),15.661538461538461,20.28337705155097,22.95377677564825,4

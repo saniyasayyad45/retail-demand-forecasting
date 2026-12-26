@@ -1,0 +1,28 @@
+product_category,model,MAE,RMSE,WAPE_pct,test_days
+Femme Footwear Boot Collection,Simple Exponential Smoothing,1.6476401338481077,2.482701710517452,47.810986026842414,65
+Femme Footwear Court Casual,Simple Exponential Smoothing,10.023345561946549,11.417613838076571,48.3321558995939,65
+Femme Footwear Flight Classic,Simple Exponential Smoothing,5.419227287123589,6.87109338823978,53.12967928552539,65
+Femme Footwear Modern Legend,Simple Exponential Smoothing,1.412988032399353,1.8749931551734327,71.1970713999674,65
+Femme Footwear Retro Legend,Simple Exponential Smoothing,2.2436572779564976,3.366782288283075,71.43983372597803,64
+Femme Footwear Trailblazer,Simple Exponential Smoothing,15.502546653848158,20.06463398008519,34.86731946367233,65
+Junior Apparel Cozy Pullovers,Simple Exponential Smoothing,6.488411028072579,8.156281690653927,47.60120957389589,65
+Junior Apparel Cozy Trousers,Simple Exponential Smoothing,6.3314735212471245,8.224409202179029,48.64607315378996,65
+Junior Apparel Crew Tees,Simple Exponential Smoothing,6.380945390607847,8.764255634939712,46.65483131490552,65
+Junior Apparel Crop Pants,Simple Exponential Smoothing,1.9912159129554783,2.5709876731119663,59.10001568132698,65
+Junior Apparel Denim Classics,Simple Exponential Smoothing,1.7161697701374559,2.3167747736139197,71.05161468721951,65
+Junior Apparel Gift Bundles,Simple Exponential Smoothing,5.769188907935405,8.724172399100036,75.3006584369079,65
+Junior Apparel Light Shells,Simple Exponential Smoothing,0.8982032111887099,1.2212968420544053,94.16646568913895,65
+Junior Apparel Miscellany,Simple Exponential Smoothing,0.7552107378374873,0.8905985422833674,108.13244655400386,63
+Junior Apparel Outer Shells,Simple Exponential Smoothing,0.3504024512443955,0.40746558983476283,195.22422283616322,39
+Junior Apparel Printed Tees,Simple Exponential Smoothing,5.3505070520421105,7.4082822341312635,45.94226662915947,65
+Junior Apparel Trousers,Simple Exponential Smoothing,3.045209196881543,3.9561974414252763,65.7603314941197,65
+Scholar Footwear Boot Collection,Simple Exponential Smoothing,5.204230598092437,6.383906074257867,63.111005387315004,65
+Scholar Footwear Canvas Styles,Simple Exponential Smoothing,1.5342793388561455,1.8484140580562194,70.23109649693625,65
+Scholar Footwear Court Casual,Simple Exponential Smoothing,11.02353242654414,13.24597666956203,41.65869812356797,65
+Scholar Footwear Flight Classic,Simple Exponential Smoothing,22.231302295204596,28.984920170849595,49.251351369744334,65
+Scholar Footwear Hardcourt,Simple Exponential Smoothing,1.5026766662382145,2.1221403217951127,77.51903436943171,65
+Scholar Footwear Modern Legend,Simple Exponential Smoothing,13.454977226097897,17.61202959477661,38.0911811714444,65
+Scholar Footwear Retro Legend,Simple Exponential Smoothing,29.564015348313486,37.074693142772226,144.9216438642818,65
+Scholar Footwear Sandals,Simple Exponential Smoothing,2.63855638953474,3.586634162413206,42.66322520391992,65
+Scholar Footwear Trailblazer,Simple Exponential Smoothing,24.870818442099576,28.87968297904789,36.45103041119442,65
+Scholar Footwear Trainer,Simple Exponential Smoothing,1.3242507670379617,1.7490216106378351,52.970030681518466,58
